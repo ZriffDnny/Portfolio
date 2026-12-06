@@ -3,7 +3,9 @@ name: Mirror to Zariffdn
 # Every push here is copied to github.com/Zariffdn/<same repo name>: all
 # branches and tags, force-pushed and pruned, so the copy matches exactly.
 # It pushes with ZARIFFDN_DEPLOY_KEY, an SSH deploy key with write access to
-# that one Zariffdn repository. The job is skipped on the Zariffdn copy.
+# that one Zariffdn repository. The job is skipped on the Zariffdn copy, and
+# for pushes by Dependabot, whose runs get no Actions secrets; its branches
+# reach the copy with the next push by anyone else.
 
 on:
   push:
@@ -19,7 +21,7 @@ concurrency:
 
 jobs:
   mirror:
-    if: github.repository_owner == 'ZriffDnny'
+    if: github.repository_owner == 'ZriffDnny' && github.actor != 'dependabot[bot]'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:

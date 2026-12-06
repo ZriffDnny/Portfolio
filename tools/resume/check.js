@@ -45,6 +45,8 @@ function linesFromItems(items) {
   const meta = await doc.getMetadata().catch(() => null);
   const info = (meta && meta.info) || {};
   const markInfo = await doc.getMarkInfo().catch(() => null);
+  // pdfjs-dist 5 returns MarkInfo as a plain object, 6 as a Map.
+  const tagged = Boolean(markInfo && (markInfo instanceof Map ? markInfo.get("Marked") : markInfo.Marked));
   const pages = [];
   const links = [];
   let structured = true;
@@ -68,7 +70,7 @@ function linesFromItems(items) {
   console.log(`subject: ${info.Subject || "(none)"}`);
   console.log(`keywords: ${info.Keywords || "(none)"}`);
   console.log(`language: ${info.Language || "(none)"}`);
-  console.log(`tagged: ${markInfo && markInfo.Marked ? "yes" : "no"}; structure tree on every page: ${structured ? "yes" : "no"}`);
+  console.log(`tagged: ${tagged ? "yes" : "no"}; structure tree on every page: ${structured ? "yes" : "no"}`);
   console.log(`links (${links.length}):`);
   for (const l of links) console.log("  " + l);
   console.log("");
@@ -84,7 +86,7 @@ function linesFromItems(items) {
   if (!String(info.Title || "").trim()) problems.push("PDF Title is empty");
   if (!String(info.Author || "").trim()) problems.push("PDF Author is empty");
   if (!String(info.Language || "").trim()) problems.push("PDF has no document language");
-  if (!markInfo || !markInfo.Marked) problems.push("PDF is not tagged (no MarkInfo Marked true)");
+  if (!tagged) problems.push("PDF is not tagged (no MarkInfo Marked true)");
   if (!structured) problems.push("a page has no structure tree");
   // Built from char codes so this file never carries the characters itself.
   const dashes = new RegExp("[" + String.fromCharCode(0x2013, 0x2014) + "]");
