@@ -60,7 +60,7 @@ const EXECUTABLE_TYPES = new Set(["", "text/javascript", "application/javascript
 // hashes the text, so the hash is taken over the same normalised text.
 function themeScriptHash(html) {
   const inline = [];
-  for (const match of html.matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script>/gi)) {
+  for (const match of html.matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script\b[^>]*>/gi)) {
     const attrs = match[1];
     if (/\bsrc\s*=/i.test(attrs)) continue;
     const type = /\btype\s*=\s*"([^"]*)"/i.exec(attrs);

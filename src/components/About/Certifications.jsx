@@ -6,7 +6,14 @@ import "../../styles/about-sections.css";
 
 // Zariff Danial holds verified badges on Credly alongside the Coursera
 // certificates. Any row whose credentialUrl points at credly.com is labelled
-// as a badge to verify rather than a certificate to view.
+// as a badge to verify rather than a certificate to view. The hostname is
+// compared, not the whole string, so a URL that only mentions credly.com
+// elsewhere (a query or a path) is not taken for a Credly badge.
+const isCredly = (url) => {
+  const host = new URL(url).hostname;
+  return host === "credly.com" || host.endsWith(".credly.com");
+};
+
 const CREDLY_PROFILE =
   "https://www.credly.com/users/zariff-danial-bin-zul-azhar";
 
@@ -140,7 +147,7 @@ function Certifications() {
                   rel="noopener noreferrer"
                   className="link-arrow certs__link"
                 >
-                  {c.credentialUrl.includes("credly.com")
+                  {isCredly(c.credentialUrl)
                     ? t("about.verifyOnCredly")
                     : t("about.viewCredential")}
                   <FiArrowUpRight aria-hidden="true" />
