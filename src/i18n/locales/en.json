@@ -85,7 +85,7 @@
     },
     "ai": {
       "q": "Do you use AI when you code?",
-      "a": "Yes, every day. I plan the work, Claude Code writes much of the code under rules I set for each repository, ChatGPT reviews the plans and reports, and I review every change. Nothing lands until it passes the project's checks. My setup is on the Uses page."
+      "a": "Yes, every day. I plan the work and use Claude Code to write and change code under rules I set for each repository, ChatGPT reviews the plans and reports, and I review every change. Nothing lands until it passes the project's checks. My setup is on the Uses page."
     },
     "title": "Frequently asked questions"
   },

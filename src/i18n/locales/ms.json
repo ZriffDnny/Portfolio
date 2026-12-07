@@ -85,7 +85,7 @@
     },
     "ai": {
       "q": "Adakah anda menggunakan AI semasa mengekod?",
-      "a": "Ya, setiap hari. Saya merancang kerja, Claude Code menulis sebahagian besar kod mengikut peraturan yang saya tetapkan untuk setiap repositori, ChatGPT menyemak rancangan dan laporannya, dan saya menyemak setiap perubahan. Tiada apa yang digabungkan sebelum lulus semakan projek. Persediaan saya ada di halaman Peralatan."
+      "a": "Ya, setiap hari. Saya merancang kerja dan menggunakan Claude Code untuk menulis dan mengubah kod mengikut peraturan yang saya tetapkan untuk setiap repositori, ChatGPT menyemak rancangan dan laporannya, dan saya menyemak setiap perubahan. Tiada apa yang digabungkan sebelum lulus semakan projek. Persediaan saya ada di halaman Peralatan."
     },
     "title": "Soalan lazim"
   },
