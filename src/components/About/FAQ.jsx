@@ -9,6 +9,7 @@ const faqs = [
   { id: "notice" },
   { id: "salary" },
   { id: "tech" },
+  { id: "ai" },
 ];
 
 function FAQ() {

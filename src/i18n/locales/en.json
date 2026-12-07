@@ -83,6 +83,10 @@
       "q": "Tech you'd love to work with next?",
       "a": "Server-side Dart, native iOS development, or anything that pushes mobile architecture forward."
     },
+    "ai": {
+      "q": "Do you use AI when you code?",
+      "a": "Yes, every day. I plan the work, Claude Code writes much of the code under rules I set for each repository, ChatGPT reviews the plans and reports, and I review every change. Nothing lands until it passes the project's checks. My setup is on the Uses page."
+    },
     "title": "Frequently asked questions"
   },
   "contact": {
@@ -295,8 +299,9 @@
   "uses": {
     "headingPre": "What I",
     "headingHighlight": "Use",
-    "subtitle": "The hardware, editor, and tools I work with every day.",
+    "subtitle": "The hardware, editor, AI tools and services I work with every day.",
     "editor": "Editor & IDE",
+    "ai": "AI & Agents",
     "languages": "Languages & Frameworks",
     "tools": "Tools & Services",
     "system": "System & Terminal",
@@ -305,6 +310,11 @@
       "vscode": "Default Dark+ theme",
       "androidStudio": "For Flutter & Android builds",
       "git": "Source control",
+      "claudeCode": "My main coding agent, in VS Code and the terminal. Each repo carries a CLAUDE.md with its commands and rules, I review every change, and lint, tests and CI must pass before it lands.",
+      "chatgpt": "My planner and second reviewer. It turns a plan into staged briefs that I paste into Claude Code, then checks each report with me before the next stage starts. I built Silent Support and HalalSaji this way.",
+      "skills": "Code review and computer use skills, document skills for Word, PDF and slides, and plugins from the official marketplace (Expo) and a third-party one (logo design).",
+      "mcp": "The Supabase server for the Silent Support database, migrations and Edge Functions, PixelEngine for pixel art sprites, and Claude's artifact server for design review pages.",
+      "connectors": "Google Drive, Gmail and Google Calendar, so Claude can read the document or email a task starts from.",
       "flutter": "Primary mobile framework",
       "dart": "Day-to-day language",
       "javascript": "Web work & this portfolio",
@@ -359,7 +369,7 @@
     "resume": "Resume · Zariff Danial",
     "resumeDesc": "One-page resume of Zariff Danial, Flutter and Dart mobile developer on MyTax at Zen Computer Systems. Read it here or download the PDF.",
     "uses": "Uses · Zariff Danial",
-    "usesDesc": "The hardware, editor, languages, and tools Zariff Danial uses day to day for mobile development.",
+    "usesDesc": "The hardware, editor, AI tools, languages and services Zariff Danial uses day to day for mobile development.",
     "mytax": "MyTax Case Study · Zariff Danial",
     "mytaxDesc": "MyTax case study: Zariff Danial is the sole mobile developer on Malaysia's official tax filing app at Zen Computer Systems, for iOS, Android and AppGallery.",
     "bestinet": "TOTP Authenticator Case Study · Zariff Danial",

@@ -23,6 +23,7 @@ import {
   SiExpo,
   SiSupabase,
   SiFigma,
+  SiClaude,
 } from "react-icons/si";
 import { VscVscode } from "react-icons/vsc";
 import { FaDatabase, FaPhp } from "react-icons/fa";
@@ -74,6 +75,7 @@ const techs = [
 // Editors, build tools and services used day to day.
 const tools = [
   { name: "VS Code", Icon: VscVscode },
+  { name: "Claude Code", Icon: SiClaude },
   { name: "Android Studio", Icon: SiAndroidstudio },
   { name: "GitHub", Icon: SiGithub },
   { name: "Postman", Icon: SiPostman },
