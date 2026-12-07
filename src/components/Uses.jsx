@@ -17,9 +17,13 @@ import {
   SiGithub,
   SiGooglechrome,
   SiArduino,
+  SiClaude,
+  SiModelcontextprotocol,
 } from "react-icons/si";
+import { RiOpenaiFill } from "react-icons/ri";
+import { FiPackage } from "react-icons/fi";
 import { VscVscode } from "react-icons/vsc";
-import { FaWindows, FaJava, FaTerminal, FaLaptopCode, FaApple } from "react-icons/fa";
+import { FaWindows, FaJava, FaTerminal, FaLaptopCode, FaApple, FaPlug } from "react-icons/fa";
 import { CgCPlusPlus } from "react-icons/cg";
 
 // Labels are product names and stay as written. Notes are looked up under
@@ -33,6 +37,41 @@ const sections = [
       { Icon: SiAndroidstudio, label: "Android Studio", noteKey: "androidStudio", note: "For Flutter & Android builds" },
       { Icon: SiGit, label: "Git", noteKey: "git", note: "Source control" },
       { Icon: SiGithub, label: "GitHub", note: "@ZriffDnny" },
+    ],
+  },
+  {
+    key: "ai",
+    items: [
+      {
+        Icon: SiClaude,
+        label: "Claude Code",
+        noteKey: "claudeCode",
+        note: "My main coding agent, in VS Code and the terminal. Each repo carries a CLAUDE.md with its commands and rules, I review every change, and lint, tests and CI must pass before it lands.",
+      },
+      {
+        Icon: RiOpenaiFill,
+        label: "ChatGPT",
+        noteKey: "chatgpt",
+        note: "My planner and second reviewer. It turns a plan into staged briefs that I paste into Claude Code, then checks each report with me before the next stage starts. I built Silent Support and HalalSaji this way.",
+      },
+      {
+        Icon: FiPackage,
+        label: "Claude Skills",
+        noteKey: "skills",
+        note: "Code review and computer use skills, document skills for Word, PDF and slides, and plugins from the official marketplace (Expo) and a third-party one (logo design).",
+      },
+      {
+        Icon: SiModelcontextprotocol,
+        label: "Model Context Protocol",
+        noteKey: "mcp",
+        note: "The Supabase server for the Silent Support database, migrations and Edge Functions, PixelEngine for pixel art sprites, and Claude's artifact server for design review pages.",
+      },
+      {
+        Icon: FaPlug,
+        label: "Claude Connectors",
+        noteKey: "connectors",
+        note: "Google Drive, Gmail and Google Calendar, so Claude can read the document or email a task starts from.",
+      },
     ],
   },
   {

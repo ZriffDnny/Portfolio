@@ -83,6 +83,10 @@
       "q": "Teknologi yang anda ingin gunakan seterusnya?",
       "a": "Dart di sisi pelayan, pembangunan iOS natif, atau apa-apa yang memacu seni bina mudah alih ke hadapan."
     },
+    "ai": {
+      "q": "Adakah anda menggunakan AI semasa mengekod?",
+      "a": "Ya, setiap hari. Saya merancang kerja, Claude Code menulis sebahagian besar kod mengikut peraturan yang saya tetapkan untuk setiap repositori, ChatGPT menyemak rancangan dan laporannya, dan saya menyemak setiap perubahan. Tiada apa yang digabungkan sebelum lulus semakan projek. Persediaan saya ada di halaman Peralatan."
+    },
     "title": "Soalan lazim"
   },
   "contact": {
@@ -295,8 +299,9 @@
   "uses": {
     "headingPre": "Apa Yang Saya",
     "headingHighlight": "Guna",
-    "subtitle": "Perkakasan, editor, dan alat yang saya gunakan setiap hari.",
+    "subtitle": "Perkakasan, editor, alat AI dan perkhidmatan yang saya gunakan setiap hari.",
     "editor": "Editor & IDE",
+    "ai": "AI & Ejen",
     "languages": "Bahasa & Rangka Kerja",
     "tools": "Alat & Perkhidmatan",
     "system": "Sistem & Terminal",
@@ -305,6 +310,11 @@
       "vscode": "Tema Default Dark+",
       "androidStudio": "Untuk binaan Flutter & Android",
       "git": "Kawalan versi",
+      "claudeCode": "Ejen pengekodan utama saya, dalam VS Code dan terminal. Setiap repo ada CLAUDE.md dengan arahan dan peraturannya, saya semak setiap perubahan, dan lint, ujian serta CI mesti lulus sebelum ia digabungkan.",
+      "chatgpt": "Perancang dan penyemak kedua saya. Ia menukar rancangan kepada taklimat berperingkat yang saya tampal ke dalam Claude Code, kemudian menyemak setiap laporan bersama saya sebelum peringkat seterusnya bermula. Saya membina Silent Support dan HalalSaji dengan cara ini.",
+      "skills": "Skill semakan kod dan penggunaan komputer, skill dokumen untuk Word, PDF dan slaid, serta plugin daripada marketplace rasmi (Expo) dan marketplace pihak ketiga (reka bentuk logo).",
+      "mcp": "Pelayan Supabase untuk pangkalan data, migrasi dan Edge Functions Silent Support, PixelEngine untuk sprite seni piksel, dan pelayan artifak Claude untuk halaman semakan reka bentuk.",
+      "connectors": "Google Drive, Gmail dan Google Kalendar, supaya Claude boleh membaca dokumen atau e-mel yang menjadi titik mula sesuatu tugasan.",
       "flutter": "Rangka kerja mudah alih utama",
       "dart": "Bahasa harian saya",
       "javascript": "Kerja web & portfolio ini",
@@ -359,7 +369,7 @@
     "resume": "Resume · Zariff Danial",
     "resumeDesc": "Resume satu halaman Zariff Danial, pembangun mudah alih Flutter dan Dart untuk MyTax di Zen Computer Systems. Baca di sini atau muat turun PDF.",
     "uses": "Peralatan · Zariff Danial",
-    "usesDesc": "Perkakasan, editor, bahasa, dan alatan yang Zariff Danial gunakan setiap hari untuk pembangunan mudah alih.",
+    "usesDesc": "Perkakasan, editor, alat AI, bahasa dan perkhidmatan yang Zariff Danial gunakan setiap hari untuk pembangunan mudah alih.",
     "mytax": "Kajian Kes MyTax · Zariff Danial",
     "mytaxDesc": "Kajian kes MyTax: Zariff Danial, satu-satunya pembangun mudah alih aplikasi cukai rasmi Malaysia di Zen Computer Systems, untuk iOS, Android dan AppGallery.",
     "bestinet": "Kajian Kes Pengesah TOTP · Zariff Danial",
