@@ -44,12 +44,35 @@ function deny(reason) {
   process.exit(0);
 }
 
+// A token walk rather than one regex, so no command can make it backtrack:
+// find `git`, skip its global options (-C and -c take a value), and if the
+// subcommand is add or stage, look for -f, a short flag cluster with f, or
+// --force (git accepts abbreviations such as --forc) before a bare `--`.
+const isGit = (token) => {
+  const name = token.replace(/["']/g, "").split(/[\\/]/).pop().toLowerCase();
+  return name === "git" || name === "git.exe";
+};
+const SHORT_FORCE = /^-[A-Za-z]*f[A-Za-z]*$/;
+const LONG_FORCE = /^--f[a-z]*$/;
+
+function isForcedAdd(tokens) {
+  for (let i = 0; i < tokens.length; i += 1) {
+    if (!isGit(tokens[i])) continue;
+    let j = i + 1;
+    while (j < tokens.length && tokens[j].startsWith("-")) j += tokens[j] === "-C" || tokens[j] === "-c" ? 2 : 1;
+    if (tokens[j] !== "add" && tokens[j] !== "stage") continue;
+    for (let k = j + 1; k < tokens.length && tokens[k] !== "--"; k += 1) {
+      if (SHORT_FORCE.test(tokens[k]) || LONG_FORCE.test(tokens[k])) return true;
+    }
+  }
+  return false;
+}
+
 if (tool === "Bash" || tool === "PowerShell") {
   const command = String(args.command ?? "");
   // One simple command at a time: split on ; & | and newlines.
   for (const segment of command.split(/[;&|\n]+/)) {
-    const add = segment.match(/\bgit(?:\s+-[Cc]\s+\S+|\s+--?[\w-]+(?:=\S+)?)*\s+(?:add|stage)\b(.*)$/);
-    if (add && /(?:^|\s)(?:--f[a-z]*|-[A-Za-z]*f[A-Za-z]*)(?=\s|$)/.test(add[1])) {
+    if (isForcedAdd(segment.trim().split(/\s+/))) {
       deny(
         "Forced git add is blocked in this repository: it is the only way an ignored file gets staged, " +
           "and .gitignore keeps the private notes (docs/private/) and the photo originals out of this " +
