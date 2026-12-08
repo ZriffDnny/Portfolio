@@ -85,7 +85,7 @@
     },
     "ai": {
       "q": "Adakah anda menggunakan AI semasa mengekod?",
-      "a": "Ya, setiap hari. Saya merancang kerja dan menggunakan Claude Code untuk menulis dan mengubah kod mengikut peraturan yang saya tetapkan untuk setiap repositori, ChatGPT menyemak rancangan dan laporannya, dan saya menyemak setiap perubahan. Tiada apa yang digabungkan sebelum lulus semakan projek. Persediaan saya ada di halaman Peralatan."
+      "a": "Ya, kerap. Saya merancang kerja dan menggunakan Claude Code untuk menulis dan mengubah kod mengikut peraturan yang saya tetapkan untuk setiap projek, ChatGPT menyemak rancangan dan laporannya, dan saya menyemak setiap perubahan. Tiada apa-apa yang digabungkan sebelum ia lulus semakan projek. Susunan alatan saya ada di halaman Peralatan."
     },
     "title": "Soalan lazim"
   },
@@ -266,7 +266,7 @@
     "silentsupport_title": "Silent Support",
     "silentsupport_desc": "Ruang peribadi untuk meluahkan rasa apabila hati terasa berat dan kata-kata sukar dicari. Ketik salah satu daripada lapan perasaan, dan respons tenang yang telah disediakan akan muncul serta-merta; balasan AI baharu pada tahap yang sama hanya menggantikannya jika balasan itu tiba dalam masa 2.5 saat dan lulus penapis nada di pelayan.",
     "halalsaji_title": "HalalSaji",
-    "halalsaji_desc": "Aplikasi untuk mencari makanan halal berdekatan dan melihat bagaimana setiap tempat disahkan. Bersijil Halal dan Milik Muslim dipaparkan sebagai dua lencana berasingan, kerana yang satu tidak menjamin yang satu lagi, dan sijil yang telah tamat tempoh serta tempat yang masih menunggu semakan turut ditandakan. Anda boleh mencari, menapis mengikut status halal, masakan, jenis daging atau waktu operasi, menyimpan kegemaran di telefon dan membuka lokasi di Google Maps. Borang untuk mencadangkan restoran atau melaporkan maklumat yang salah dibina supaya tidak boleh mengubah status halal dengan sendirinya. Dibina secara solo pada Jun 2026 dengan Flutter dan Provider, bersama lapisan data Firestore baca sahaja yang sudah sedia; buat masa ini ia menggunakan data contoh.",
+    "halalsaji_desc": "Aplikasi untuk mencari makanan halal berdekatan dan melihat bagaimana setiap tempat disahkan. Bersijil Halal dan Milik Muslim dipaparkan sebagai dua lencana berasingan, kerana yang satu tidak menjamin yang satu lagi, dan sijil yang telah tamat tempoh serta tempat yang masih menunggu semakan turut ditandakan. Anda boleh mencari, menapis mengikut status halal, masakan, jenis daging atau waktu operasi, menyimpan kegemaran di telefon dan membuka lokasi di Google Maps. Borang untuk mencadangkan restoran atau melaporkan maklumat yang salah dibina supaya tidak boleh mengubah status halal dengan sendirinya. Dibina pada Jun 2026 dengan Flutter dan Provider, bersama lapisan data Firestore baca sahaja yang sudah sedia; buat masa ini ia menggunakan data contoh.",
     "baglock_title": "Kunci Beg Cap Jari Anti-Kecurian",
     "baglock_desc": "Projek tahun akhir saya: beg yang terbuka dengan cap jari dan meminta bantuan apabila cap jari itu tidak dikenali. Satu cap jari berdaftar mengawal servo, satu sentuhan membuka kunci dan sentuhan berikutnya mengunci semula. Tanpa skrin, buzzer sahaja yang bercakap, dengan bunyi bip berbeza ketika sistem dihidupkan, cap jari diambil, padanan berjaya dan padanan gagal. Selepas tiga padanan gagal berturut-turut, ia membunyikan penggera, membaca modul GPS dan menghantar dua SMS ke nombor yang ditetapkan, amaran ringkas dahulu, kemudian koordinat hingga enam tempat perpuluhan. Arduino Uno tidak boleh mendengar tiga port SoftwareSerial serentak, jadi ia membuka setiap satu secara bergilir dan menghidupkan semula sensor cap jari selepas itu.",
     "bookstore_title": "Kedai Buku",
@@ -310,11 +310,11 @@
       "vscode": "Tema Default Dark+",
       "androidStudio": "Untuk binaan Flutter & Android",
       "git": "Kawalan versi",
-      "claudeCode": "Ejen pengekodan utama saya, dalam VS Code dan terminal. Setiap repo ada CLAUDE.md dengan arahan dan peraturannya, saya semak setiap perubahan, dan lint, ujian serta CI mesti lulus sebelum ia digabungkan.",
+      "claudeCode": "Ejen pengekodan utama saya, dalam VS Code dan terminal. Laman ini dan Silent Support masing-masing ada CLAUDE.md dengan perintah dan peraturannya. Saya menyemak setiap perubahan, dan tiada apa-apa yang digabungkan sebelum ia lulus semakan projek itu.",
       "chatgpt": "Perancang dan penyemak kedua saya. Ia menukar rancangan kepada taklimat berperingkat yang saya tampal ke dalam Claude Code, kemudian menyemak setiap laporan bersama saya sebelum peringkat seterusnya bermula. Saya membina Silent Support dan HalalSaji dengan cara ini.",
-      "skills": "Skill semakan kod dan penggunaan komputer, skill dokumen untuk Word, PDF dan slaid, serta plugin daripada marketplace rasmi (Expo) dan marketplace pihak ketiga (reka bentuk logo).",
-      "mcp": "Pelayan Supabase untuk pangkalan data, migrasi dan Edge Functions Silent Support, PixelEngine untuk sprite seni piksel, dan pelayan artifak Claude untuk halaman semakan reka bentuk.",
-      "connectors": "Google Drive, Gmail dan Google Kalendar, supaya Claude boleh membaca dokumen atau e-mel yang menjadi titik mula sesuatu tugasan.",
+      "skills": "Skill semakan kod dan penggunaan komputer, plugin daripada pasaran rasmi (Expo) dan pasaran pihak ketiga (reka bentuk logo), serta alatan saya sendiri untuk laman ini: skill preflight yang menjalankan semakan CI laman ini secara setempat dan subagen yang menyemak teks dengan sumbernya.",
+      "mcp": "Pelayan Supabase untuk pangkalan data dan migrasi Silent Support.",
+      "connectors": "Google Calendar dan Google Drive, disambungkan dalam aplikasi Claude di telefon saya.",
       "flutter": "Rangka kerja mudah alih utama",
       "dart": "Bahasa harian saya",
       "javascript": "Kerja web & portfolio ini",

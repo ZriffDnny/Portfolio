@@ -16,7 +16,7 @@ import usePageMeta from "../hooks/usePageMeta";
 import "../styles/casestudy.css";
 
 // Every fact on this page comes from the public repository below: the app
-// (app/, src/), the two Supabase Edge Functions and the three migrations.
+// (app/, src/), the two Supabase Edge Functions and the four migrations.
 // The timings and limits quoted are constants in that code.
 const REPO = "https://github.com/ZriffDnny/Silent-Support-App";
 
@@ -164,7 +164,7 @@ function SilentSupportCaseStudy() {
             <dl className="meta-list cs-meta cs-rise">
               <div>
                 <dt>Role</dt>
-                <dd>Solo: app, backend and prompt</dd>
+                <dd>App, backend and prompt</dd>
               </div>
               <div>
                 <dt>Status</dt>
@@ -188,7 +188,7 @@ function SilentSupportCaseStudy() {
             </dl>
             <p className="text-3 small cs-caption cs-rise">
               Written from the public repository: the app, two Supabase Edge
-              Functions and three database migrations.
+              Functions and four database migrations.
             </p>
           </header>
         </Container>
@@ -268,10 +268,12 @@ function SilentSupportCaseStudy() {
                   limits every row to its owner.
                 </li>
                 <li>
-                  <strong>Three migrations got there.</strong> The first let
+                  <strong>Four migrations got there.</strong> The first let
                   anonymous clients write, flagged in a comment as security
                   debt; the second dropped that and emptied the table; the
-                  third added owner-only policies.
+                  third added owner-only policies; the fourth made a clear
+                  final, recording only the account and check-in ids of what
+                  was cleared, so a late upload cannot bring one back.
                 </li>
                 <li>
                   <strong>Account deletion runs on the server.</strong> An Edge
@@ -341,11 +343,11 @@ function SilentSupportCaseStudy() {
                   Functions.
                 </li>
                 <li>
-                  <strong>Sync only adds.</strong> Clearing history deletes the
-                  account&apos;s rows and this phone&apos;s copy, but another
-                  signed-in phone would upload its copy again at its next sync;
-                  the clear dialog warns about it. A clear that reaches every
-                  device needs sync to record deletions.
+                  <strong>Other phones keep their copy.</strong> Clearing history
+                  deletes the account&apos;s rows and this phone&apos;s copy.
+                  Another signed-in phone may keep its own copy until it is
+                  cleared there, as the clear dialog says, but the server no
+                  longer accepts the cleared check-ins from it.
                 </li>
                 <li>
                   <strong>Two copies kept in step by hand.</strong> The
