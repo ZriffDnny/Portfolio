@@ -3,7 +3,8 @@
 // Claude, so the rule is met while it is still working on the file instead of
 // at the next `npm test`. Same scope and pattern as the dash rule in
 // src/contract.test.js: text files only, nothing git ignores, no dot
-// directories but .github. The characters are built from char codes so this
+// directories but .github and the committed parts of .claude (settings.json,
+// skills/, agents/). The characters are built from char codes so this
 // file does not match itself.
 import { readFileSync } from "node:fs";
 import { relative, resolve } from "node:path";
@@ -34,9 +35,11 @@ if (!filePath) process.exit(0);
 const root = resolve(process.env.CLAUDE_PROJECT_DIR || input.cwd || process.cwd());
 const rel = relative(root, resolve(filePath)).split("\\").join("/");
 const outside = rel.startsWith("../") || rel === ".." || /^[a-z]:/i.test(rel);
+const CLAUDE_KEEP = /^\.claude\/(?:settings\.json|skills|agents)(?:\/|$)/;
 const skipped =
   SKIP.some((path) => rel === path || rel.startsWith(path)) ||
-  rel.split("/").some((part) => part.startsWith(".") && part !== ".github");
+  rel.split("/").some((part) => part.startsWith(".") && part !== ".github" && part !== ".claude") ||
+  (rel.startsWith(".claude/") && !CLAUDE_KEEP.test(rel));
 if (outside || skipped || !TEXT_FILE.test(rel)) process.exit(0);
 
 let text;
