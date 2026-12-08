@@ -85,7 +85,7 @@
     },
     "ai": {
       "q": "Do you use AI when you code?",
-      "a": "Yes, every day. I plan the work and use Claude Code to write and change code under rules I set for each repository, ChatGPT reviews the plans and reports, and I review every change. Nothing lands until it passes the project's checks. My setup is on the Uses page."
+      "a": "Yes, regularly. I plan the work and use Claude Code to write and change code under rules I set for each project, ChatGPT reviews the plans and reports, and I review every change. Nothing lands until it passes the project's checks. My setup is on the Uses page."
     },
     "title": "Frequently asked questions"
   },
@@ -266,7 +266,7 @@
     "silentsupport_title": "Silent Support",
     "silentsupport_desc": "A private place to check in when feelings are heavy and words are hard. Tap one of eight feelings and a calm, pre-written reply appears at once; a freshly written AI reply at the same depth replaces it only if it arrives within 2.5 seconds and passes a server-side tone filter.",
     "halalsaji_title": "HalalSaji",
-    "halalsaji_desc": "An app for finding halal food nearby and seeing how each place was verified. Halal Certified and Muslim Owned are separate badges, because one does not imply the other, and expired certificates and places pending review are flagged too. You can search, filter by halal status, cuisine, meat type or opening hours, save favourites on the phone and open a place in Google Maps. The forms to suggest a restaurant or report wrong details are built so they can never change a halal status on their own. Built solo in June 2026 with Flutter and Provider, with a read-only Firestore data layer ready; for now it runs on sample data.",
+    "halalsaji_desc": "An app for finding halal food nearby and seeing how each place was verified. Halal Certified and Muslim Owned are separate badges, because one does not imply the other, and expired certificates and places pending review are flagged too. You can search, filter by halal status, cuisine, meat type or opening hours, save favourites on the phone and open a place in Google Maps. The forms to suggest a restaurant or report wrong details are built so they can never change a halal status on their own. Built in June 2026 with Flutter and Provider, with a read-only Firestore data layer ready; for now it runs on sample data.",
     "baglock_title": "Anti-theft fingerprint bag lock",
     "baglock_desc": "My final year project: a bag that opens to a fingerprint and calls for help when it does not. One enrolled finger toggles the servo, unlock on a touch and lock on the next, and with no screen the buzzer does all the talking, a different beep for boot, capture, match and refusal. Three failed matches in a row and it sounds the alarm, reads the GPS and texts a preset number twice, a plain warning then the coordinates to six decimal places. An Arduino Uno cannot listen on three software serial ports at once, so it opens each one in turn and brings the sensor back up afterwards.",
     "bookstore_title": "Bookstore",
@@ -310,11 +310,11 @@
       "vscode": "Default Dark+ theme",
       "androidStudio": "For Flutter & Android builds",
       "git": "Source control",
-      "claudeCode": "My main coding agent, in VS Code and the terminal. Each repo carries a CLAUDE.md with its commands and rules, I review every change, and lint, tests and CI must pass before it lands.",
+      "claudeCode": "My main coding agent, in VS Code and the terminal. This site and Silent Support each carry a CLAUDE.md with their commands and rules. I review every change, and nothing lands until it passes that project's checks.",
       "chatgpt": "My planner and second reviewer. It turns a plan into staged briefs that I paste into Claude Code, then checks each report with me before the next stage starts. I built Silent Support and HalalSaji this way.",
-      "skills": "Code review and computer use skills, document skills for Word, PDF and slides, and plugins from the official marketplace (Expo) and a third-party one (logo design).",
-      "mcp": "The Supabase server for the Silent Support database, migrations and Edge Functions, PixelEngine for pixel art sprites, and Claude's artifact server for design review pages.",
-      "connectors": "Google Drive, Gmail and Google Calendar, so Claude can read the document or email a task starts from.",
+      "skills": "Code review and computer use skills, plugins from the official marketplace (Expo) and a third-party one (logo design), and my own for this site: a preflight skill that runs its CI checks locally and a subagent that checks copy against its sources.",
+      "mcp": "The Supabase server for the Silent Support database and migrations.",
+      "connectors": "Google Calendar and Google Drive, connected in the Claude app on my phone.",
       "flutter": "Primary mobile framework",
       "dart": "Day-to-day language",
       "javascript": "Web work & this portfolio",
