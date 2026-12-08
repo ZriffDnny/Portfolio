@@ -56,7 +56,9 @@ function filesUnder(dir, pattern) {
 
 // Every text file in the repository, for the rules that hold everywhere.
 // Skips what git ignores (node_modules, dist, build, docs/private, the sweep
-// output, every other dot directory) and the lockfile.
+// output, every dot directory but .github and the committed parts of .claude)
+// and the lockfile. The rest of .claude is local state (settings.local.json,
+// worktrees) and is never read.
 const TEXT_FILE = /\.(?:jsx?|[cm]js|css|json|md|html|ya?ml|xml|txt|svg)$/i;
 const SKIP = new Set([
   "node_modules",
@@ -74,11 +76,16 @@ const SKIP = new Set([
   "package-lock.json",
 ]);
 
+const CLAUDE_KEEP = /^\.claude\/(?:settings\.json|skills|agents)(?:\/|$)/;
+const skipDot = (path, name) =>
+  (name.startsWith(".") && name !== ".github" && name !== ".claude") ||
+  (path.startsWith(".claude/") && !CLAUDE_KEEP.test(path));
+
 function textFiles(dir = "") {
   const out = [];
   for (const entry of readdirSync(join(ROOT, dir), { withFileTypes: true })) {
     const path = dir ? `${dir}/${entry.name}` : entry.name;
-    if (SKIP.has(path) || (entry.name.startsWith(".") && entry.name !== ".github")) continue;
+    if (SKIP.has(path) || skipDot(path, entry.name)) continue;
     if (entry.isDirectory()) out.push(...textFiles(path));
     else if (TEXT_FILE.test(entry.name)) out.push(path);
   }
