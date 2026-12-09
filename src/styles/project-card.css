@@ -103,8 +103,14 @@
   padding-top: var(--s-4);
   display: flex;
   align-items: center;
+  flex-wrap: wrap;
   justify-content: space-between;
   gap: var(--s-3);
+}
+
+/* A card with a code link and a demo link wraps them as whole units */
+.pcard__footer .link-arrow {
+  white-space: nowrap;
 }
 
 /* Wide (featured) variant: media on the left, body on the right */

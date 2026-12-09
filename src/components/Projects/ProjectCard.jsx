@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
-import { FiArrowRight, FiGithub } from "react-icons/fi";
+import { FiArrowRight, FiExternalLink, FiGithub } from "react-icons/fi";
 import Chip from "../ui/Chip";
 import PhoneFrame from "../ui/PhoneFrame";
 import Button from "../ui/Button";
@@ -30,6 +30,7 @@ function ProjectCard({ project, variant = "default", clamp = 0, priority = false
     imgFit = "cover",
     tags = [],
     ghLink,
+    liveLink,
     caseStudy,
     personal,
     proprietary,
@@ -87,9 +88,16 @@ function ProjectCard({ project, variant = "default", clamp = 0, priority = false
     );
   } else if (ghLink) {
     cta = (
-      <a href={ghLink} target="_blank" rel="noopener noreferrer" className="link-arrow">
-        <FiGithub aria-hidden="true" /> {t("projects.viewCode")}
-      </a>
+      <>
+        <a href={ghLink} target="_blank" rel="noopener noreferrer" className="link-arrow">
+          <FiGithub aria-hidden="true" /> {t("projects.viewCode")}
+        </a>
+        {liveLink && (
+          <a href={liveLink} target="_blank" rel="noopener noreferrer" className="link-arrow">
+            <FiExternalLink aria-hidden="true" /> {t("projects.tryLive")}
+          </a>
+        )}
+      </>
     );
   } else {
     cta = <span className="pcard__norepo mono small text-3">{t("projects.noRepo")}</span>;

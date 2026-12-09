@@ -250,7 +250,7 @@
     }
   },
   "projects": {
-    "intro": "Production work, company work, two personal apps and the university projects that got me started.",
+    "intro": "Production work, company work, three personal apps and the university projects that got me started.",
     "filterAll": "All",
     "filterWeb": "Web",
     "filterMobile": "Mobile",
@@ -267,6 +267,8 @@
     "silentsupport_desc": "A private place to check in when feelings are heavy and words are hard. Tap one of eight feelings and a calm, pre-written reply appears at once; a freshly written AI reply at the same depth replaces it only if it arrives within 2.5 seconds and passes a server-side tone filter.",
     "halalsaji_title": "HalalSaji",
     "halalsaji_desc": "An app for finding halal food nearby and seeing how each place was verified. Halal Certified and Muslim Owned are separate badges, because one does not imply the other, and expired certificates and places pending review are flagged too. You can search, filter by halal status, cuisine, meat type or opening hours, save favourites on the phone and open a place in Google Maps. The forms to suggest a restaurant or report wrong details are built so they can never change a halal status on their own. Built in June 2026 with Flutter and Provider, with a read-only Firestore data layer ready; for now it runs on sample data.",
+    "moviegenre_title": "Movie Genre Predictor",
+    "moviegenre_desc": "Paste a movie's plot and get its likely genres, each with the words that pointed to it. I trained the model in Python with scikit-learn: TF-IDF and one logistic regression for each of 15 genres, on 38,397 Wikipedia plot summaries from the CMU Movie Summary Corpus, split into training, validation and held-out test sets. Its weights are exported to JSON and run in plain Dart inside a Flutter app, so it predicts offline on a phone, or in the browser without your text being sent anywhere, and tests check that Python and Dart give the same answers. Built in October 2026, returning to the topic of my 2024 bootcamp capstone.",
     "baglock_title": "Anti-theft fingerprint bag lock",
     "baglock_desc": "My final year project: a bag that opens to a fingerprint and calls for help when it does not. One enrolled finger toggles the servo, unlock on a touch and lock on the next, and with no screen the buzzer does all the talking, a different beep for boot, capture, match and refusal. Three failed matches in a row and it sounds the alarm, reads the GPS and texts a preset number twice, a plain warning then the coordinates to six decimal places. An Arduino Uno cannot listen on three software serial ports at once, so it opens each one in turn and brings the sensor back up afterwards.",
     "bookstore_title": "Bookstore",
@@ -275,6 +277,7 @@
     "featuredCta": "Read the case study",
     "viewCode": "View code",
     "noRepo": "No public repo",
+    "tryLive": "Try it in your browser",
     "productionBadge": "In production",
     "mytax_title": "MyTax",
     "mytax_desc": "Malaysia's official income tax filing app, used by taxpayers nationwide. I am its sole mobile developer on iOS and Android, and on the separate HMS codebase that ships to Huawei AppGallery. My fixes went out in four iOS releases in ten days in the 2026 filing season, and I moved the server's push sends to FCM HTTP v1 and added topic broadcasts and Android image notifications in the app."
