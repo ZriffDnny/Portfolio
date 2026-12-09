@@ -36,6 +36,7 @@ function Footer({ inert = false, resumeIntent = {} }) {
               <li><Link to="/mytax">MyTax</Link></li>
               <li><Link to="/bestinet">{t("footer.bestinet")}</Link></li>
               <li><Link to="/silent-support">{t("footer.silentSupport")}</Link></li>
+              <li><Link to="/movie-genre-predictor">{t("footer.movieGenre")}</Link></li>
               <li><Link to="/baglock">{t("footer.baglock")}</Link></li>
             </ul>
           </div>

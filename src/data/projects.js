@@ -53,6 +53,7 @@ export const projects = [
     img: movieGenreScreens[0],
     imgKind: "phone",
     personal: true,
+    caseStudy: "/movie-genre-predictor",
     tags: ["Flutter", "Dart", "Python", "scikit-learn", "NLP"],
     ghLink: "https://github.com/ZriffDnny/movie-genre-predictor",
     liveLink: "https://zriffdnny.github.io/movie-genre-predictor/",

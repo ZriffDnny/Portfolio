@@ -75,6 +75,13 @@ const CARDS = [
     phone: "src/Assets/featured/silent-1.webp",
   },
   {
+    slug: "movie-genre-predictor",
+    eyebrow: "Case study · Personal project",
+    title: "Movie Genre Predictor",
+    // The prediction screen on an example plot written for the app.
+    phone: "src/Assets/featured/moviegenre-1.webp",
+  },
+  {
     slug: "baglock",
     eyebrow: "Case study · Final year project",
     title: "Anti-theft fingerprint bag lock",

@@ -14,6 +14,8 @@ import halalsaji1 from "../Assets/featured/halalsaji-1.webp";
 import halalsaji1Small from "../Assets/featured/halalsaji-1-300.webp";
 import moviegenre1 from "../Assets/featured/moviegenre-1.webp";
 import moviegenre1Small from "../Assets/featured/moviegenre-1-300.webp";
+import moviegenre2 from "../Assets/featured/moviegenre-2.webp";
+import moviegenre2Small from "../Assets/featured/moviegenre-2-300.webp";
 
 // Every phone screenshot the site renders, paired with the 300px rendition
 // PhoneFrame offers to 1x screens. Originals are 589x1280 WebP; the small ones
@@ -77,6 +79,7 @@ register(silent2, silent2Small);
 register(silent3, silent3Small);
 register(halalsaji1, halalsaji1Small);
 register(moviegenre1, moviegenre1Small);
+register(moviegenre2, moviegenre2Small);
 
 // The MyTax shots, in the order the home hero and case study show them.
 export const mytaxScreens = [mytax1, mytax2, mytax3];
@@ -90,7 +93,8 @@ export const silentSupportScreens = [silent1, silent2, silent3];
 // Malaysia time on its sample data (no certificate numbers on screen).
 export const halalSajiScreens = [halalsaji1];
 
-// Movie Genre Predictor: the prediction screen from the repository's README
-// (a release build on an Android emulator), with a band of the app's own
-// background added on top so the frame's island clears the title.
-export const movieGenreScreens = [moviegenre1];
+// Movie Genre Predictor: the prediction and About screens from the
+// repository's README (a release build on an Android emulator), each with a
+// band added on top so the frame's island clears the title: the page
+// background over the prediction screen, the app bar's colour over About.
+export const movieGenreScreens = [moviegenre1, moviegenre2];

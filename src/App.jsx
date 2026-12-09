@@ -42,6 +42,7 @@ const Uses = lazyPreload(() => import("./components/Uses"));
 const MyTaxCaseStudy = lazyPreload(() => import("./components/MyTaxCaseStudy"));
 const BestinetCaseStudy = lazyPreload(() => import("./components/BestinetCaseStudy"));
 const SilentSupportCaseStudy = lazyPreload(() => import("./components/SilentSupportCaseStudy"));
+const MovieGenreCaseStudy = lazyPreload(() => import("./components/MovieGenreCaseStudy"));
 const BaglockCaseStudy = lazyPreload(() => import("./components/BaglockCaseStudy"));
 const NotFound = lazyPreload(() => import("./components/NotFound"));
 
@@ -56,6 +57,7 @@ const IDLE_ROUTES = [
   MyTaxCaseStudy,
   BestinetCaseStudy,
   SilentSupportCaseStudy,
+  MovieGenreCaseStudy,
   BaglockCaseStudy,
 ];
 
@@ -173,6 +175,7 @@ function AnimatedRoutes() {
             <Route path="/mytax" element={<PageWrap><MyTaxCaseStudy /></PageWrap>} />
             <Route path="/bestinet" element={<PageWrap><BestinetCaseStudy /></PageWrap>} />
             <Route path="/silent-support" element={<PageWrap><SilentSupportCaseStudy /></PageWrap>} />
+            <Route path="/movie-genre-predictor" element={<PageWrap><MovieGenreCaseStudy /></PageWrap>} />
             <Route path="/baglock" element={<PageWrap><BaglockCaseStudy /></PageWrap>} />
             <Route path="*" element={<PageWrap><NotFound /></PageWrap>} />
           </Routes>

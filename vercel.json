@@ -16,6 +16,7 @@
     { "source": "/mytax", "destination": "/mytax.html" },
     { "source": "/bestinet", "destination": "/bestinet.html" },
     { "source": "/silent-support", "destination": "/silent-support.html" },
+    { "source": "/movie-genre-predictor", "destination": "/movie-genre-predictor.html" },
     { "source": "/baglock", "destination": "/baglock.html" }
   ],
   "headers": [

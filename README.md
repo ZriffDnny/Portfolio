@@ -6,7 +6,7 @@ Live at [zariffdanial.vercel.app](https://zariffdanial.vercel.app/).
 
 ![The home page hero: "Malaysia files its taxes on an app I ship." beside MyTax screens in phone frames](public/og/home.jpg)
 
-A personal site for a Flutter developer: four case studies (MyTax, the Bestinet TOTP work, Silent Support and the fingerprint bag lock final year project), selected projects, a one-page resume, and an about page with experience, education, certifications and a contact form. Dark and light themes, English and Bahasa Malaysia (the four case studies are English only).
+A personal site for a Flutter developer: five case studies (MyTax, the Bestinet TOTP work, Silent Support, the Movie Genre Predictor and the fingerprint bag lock final year project), selected projects, a one-page resume, and an about page with experience, education, certifications and a contact form. Dark and light themes, English and Bahasa Malaysia (the five case studies are English only).
 
 ## Stack
 

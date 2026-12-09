@@ -72,6 +72,20 @@ export const ROUTES = [
     },
   },
   {
+    name: "movie-genre-predictor",
+    path: "/movie-genre-predictor",
+    titleKey: "movieGenre",
+    descKey: "movieGenreDesc",
+    type: "article",
+    englishOnly: true,
+    image: {
+      path: "/og/movie-genre-predictor.jpg",
+      alt: "Movie Genre Predictor case study by Zariff Danial, with the app predicting Western for a plot about a gunslinger",
+      width: 1200,
+      height: 630,
+    },
+  },
+  {
     name: "baglock",
     path: "/baglock",
     titleKey: "baglock",
