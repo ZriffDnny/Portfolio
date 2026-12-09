@@ -1,4 +1,4 @@
-import { motion, useReducedMotion } from "framer-motion";
+import { m, useReducedMotion } from "framer-motion";
 import Tilt from "react-parallax-tilt";
 import { Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
@@ -39,14 +39,14 @@ const PROOF = [
 function HeroLine({ children, index, accent = false }) {
   return (
     <span className={`home-hero__line${accent ? " home-hero__line--accent" : ""}`}>
-      <motion.span
+      <m.span
         className="home-hero__line-inner"
         initial={{ y: "110%" }}
         animate={{ y: 0 }}
         transition={{ duration: 0.9, delay: index * 0.09, ease: EASE }}
       >
         {children}
-      </motion.span>
+      </m.span>
     </span>
   );
 }
@@ -124,7 +124,7 @@ function Home() {
               </Reveal>
             </div>
 
-            <motion.div
+            <m.div
               className="home-hero__visual"
               initial={{ opacity: 0, y: 24 }}
               animate={{ opacity: 1, y: 0 }}
@@ -149,7 +149,7 @@ function Home() {
                   <PhoneFrame src={screenshots[2]} alt="" size="sm" />
                 </div>
               </div>
-            </motion.div>
+            </m.div>
           </div>
         </Container>
       </Section>

@@ -5,7 +5,7 @@ import {
   Routes,
   useLocation,
 } from "react-router-dom";
-import { AnimatePresence, motion, MotionConfig } from "framer-motion";
+import { AnimatePresence, domAnimation, LazyMotion, m, MotionConfig } from "framer-motion";
 import { Analytics } from "@vercel/analytics/react";
 import { SpeedInsights } from "@vercel/speed-insights/react";
 import { useTranslation } from "react-i18next";
@@ -125,9 +125,9 @@ const pageVariants = {
 function PageWrap({ children }) {
   usePageEntry();
   return (
-    <motion.div initial="initial" animate="animate" exit="exit" variants={pageVariants}>
+    <m.div initial="initial" animate="animate" exit="exit" variants={pageVariants}>
       {children}
-    </motion.div>
+    </m.div>
   );
 }
 
@@ -247,31 +247,36 @@ function App({ analyticsChange = null }) {
     <ThemeProvider>
       <ToastProvider>
         <MotionConfig reducedMotion="user">
-          <Router>
-            <HtmlLang />
-            {preloader && <Preloader onDone={hidePreloader} />}
-            <Backdrop />
-            <a href="#main" className="skip-link" inert={menuOpen} onClick={skipToMain}>
-              {t("skipToContent", "Skip to content")}
-            </a>
-            <div className="App">
-              <CustomCursor />
-              <ScrollProgress />
-              <Navbar onMenuChange={setMenuOpen} resumeIntent={resumeIntent} />
-              <ScrollToTop />
-              <SocialSidebar inert={menuOpen} />
-              <main id="main" tabIndex={-1} inert={menuOpen}>
-                <AnimatedRoutes />
-              </main>
-              <BackToTop inert={menuOpen} />
-              <Footer inert={menuOpen} resumeIntent={resumeIntent} />
-            </div>
-            <ToastContainer />
-            <AnalyticsNotice change={analyticsChange} />
-            <KonamiEgg />
-            <Analytics beforeSend={dropIfOptedOut} />
-            <SpeedInsights beforeSend={dropIfOptedOut} />
-          </Router>
+          {/* The lean m components plus animation and gesture features only;
+              /project adds the layout features it needs (see Projects.jsx).
+              strict makes a stray full motion component throw. */}
+          <LazyMotion features={domAnimation} strict>
+            <Router>
+              <HtmlLang />
+              {preloader && <Preloader onDone={hidePreloader} />}
+              <Backdrop />
+              <a href="#main" className="skip-link" inert={menuOpen} onClick={skipToMain}>
+                {t("skipToContent", "Skip to content")}
+              </a>
+              <div className="App">
+                <CustomCursor />
+                <ScrollProgress />
+                <Navbar onMenuChange={setMenuOpen} resumeIntent={resumeIntent} />
+                <ScrollToTop />
+                <SocialSidebar inert={menuOpen} />
+                <main id="main" tabIndex={-1} inert={menuOpen}>
+                  <AnimatedRoutes />
+                </main>
+                <BackToTop inert={menuOpen} />
+                <Footer inert={menuOpen} resumeIntent={resumeIntent} />
+              </div>
+              <ToastContainer />
+              <AnalyticsNotice change={analyticsChange} />
+              <KonamiEgg />
+              <Analytics beforeSend={dropIfOptedOut} />
+              <SpeedInsights beforeSend={dropIfOptedOut} />
+            </Router>
+          </LazyMotion>
         </MotionConfig>
       </ToastProvider>
     </ThemeProvider>

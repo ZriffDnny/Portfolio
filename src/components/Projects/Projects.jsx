@@ -1,7 +1,7 @@
 import "../../styles/projects.css";
 import { useRef, useState } from "react";
 import { useTranslation } from "react-i18next";
-import { motion, AnimatePresence } from "framer-motion";
+import { m, AnimatePresence, domMax, LazyMotion } from "framer-motion";
 import { Container, Section, SectionHeading, Stagger, StaggerItem } from "../ui";
 import ProjectCard from "./ProjectCard";
 import CtaBand from "../CtaBand";
@@ -81,8 +81,11 @@ function Projects() {
     if (el) el.focus();
   };
 
+  // App loads only domAnimation. This page alone animates layout (the filter
+  // pill's layoutId, the grid's popLayout reflow), so it loads domMax here,
+  // which keeps the layout code in this route's chunk rather than the shell.
   return (
-    <>
+    <LazyMotion features={domMax} strict>
       <Section className="projects-section" aria-labelledby="projects-title">
         <Container>
           <SectionHeading
@@ -93,7 +96,7 @@ function Projects() {
             lead={t("projects.intro")}
           />
 
-          <motion.div className="projects-filters" layoutScroll>
+          <m.div className="projects-filters" layoutScroll>
             <div
               className="projects-filters__list"
               role="tablist"
@@ -120,7 +123,7 @@ function Projects() {
                     onKeyDown={onTabKeyDown}
                   >
                     {isActive && (
-                      <motion.span
+                      <m.span
                         layoutId="projects-filter-pill"
                         className="projects-filter__pill"
                         aria-hidden="true"
@@ -133,7 +136,7 @@ function Projects() {
                 );
               })}
             </div>
-          </motion.div>
+          </m.div>
 
           <div
             id="projects-panel"
@@ -170,7 +173,7 @@ function Projects() {
 
       {/* The page ends on the same call to action as Home. */}
       <CtaBand resume flushTop />
-    </>
+    </LazyMotion>
   );
 }
 
