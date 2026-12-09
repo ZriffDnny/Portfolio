@@ -202,7 +202,7 @@
       "role": "IT Support Intern (Industrial Training)",
       "company": "Pantai Hospital Klang",
       "period": "September 2023 hingga Disember 2023",
-      "meta": "Jabatan IT · Klang, Selangor · Latihan industri",
+      "meta": "Jabatan IT · Klang, Selangor · Di pejabat · Latihan industri",
       "b1": "Menyelesaikan masalah perkakasan dan perisian untuk doktor dan kakitangan di kebanyakan jabatan sebaik sahaja ia timbul, daripada komputer meja yang tidak dapat dihidupkan ketika pesakit sedang menunggu hingga pelayar yang tergantung, kertas pencetak yang tersekat dan paparan giliran pesakit yang terputus sambungan.",
       "b2": "Memantau sistem maklumat hospital dan membantu kakitangan serta doktor yang menghadapi masalah dengannya atau dengan sistem hospital yang lain.",
       "b3": "Menyediakan komputer meja dari awal hingga akhir, daripada peranti persisian serta tetapan paparan dan desktop hingga kata laluan, antivirus dan semakan prestasi, berserta nota persediaan untuk penyelenggara seterusnya. Menyiapkan bilik mesyuarat untuk satu persidangan, dengan komputer riba, projektor, kamera, audio, bateri dan rangkaian disemak terlebih dahulu.",
@@ -297,7 +297,8 @@
     "builtWith": "Dibina dengan React, dihoskan di Vercel.",
     "bestinet": "Pengesah TOTP",
     "baglock": "Kunci beg cap jari",
-    "silentSupport": "Silent Support"
+    "silentSupport": "Silent Support",
+    "movieGenre": "Movie Genre Predictor"
   },
   "uses": {
     "headingPre": "Apa Yang Saya",
@@ -382,7 +383,9 @@
     "notFound": "404 · Zariff Danial",
     "notFoundDesc": "Halaman yang anda cari tidak wujud.",
     "silentSupport": "Kajian Kes Silent Support · Zariff Danial",
-    "silentSupportDesc": "Kajian kes Silent Support, aplikasi React Native Zariff Danial: respons tenang 0 ms, AI hanya dalam 2.5 s, penapis nada di pelayan, sejarah di telefon dahulu."
+    "silentSupportDesc": "Kajian kes Silent Support, aplikasi React Native Zariff Danial: respons tenang 0 ms, AI hanya dalam 2.5 s, penapis nada di pelayan, sejarah di telefon dahulu.",
+    "movieGenre": "Kajian Kes Movie Genre Predictor · Zariff Danial",
+    "movieGenreDesc": "Kajian kes Movie Genre Predictor Zariff Danial: model scikit-learn yang berjalan secara luar talian dalam Dart biasa pada aplikasi Flutter, diuji supaya jawapannya sepadan dengan Python."
   },
   "caseStudy": {
     "englishOnly": "Kajian kes ini hanya tersedia dalam Bahasa Inggeris.",

@@ -202,7 +202,7 @@
       "role": "IT Support Intern (Industrial Training)",
       "company": "Pantai Hospital Klang",
       "period": "September 2023 to December 2023",
-      "meta": "IT department · Klang, Selangor · Industrial training",
+      "meta": "IT department · Klang, Selangor · On-site · Industrial training",
       "b1": "Resolved hardware and software problems for doctors and staff across most departments as they came up, from a desktop that would not start while patients waited to a frozen browser, a printer jam and a patient queue display that had gone offline.",
       "b2": "Monitored the hospital information system and supported staff and doctors who ran into problems with it or with other hospital systems.",
       "b3": "Set up desktop workstations end to end, from peripherals, display and desktop settings to passwords, antivirus and performance checks, with setup notes for whoever maintains them next. Prepared a meeting room for a conference, checking the laptop, projector, camera, audio, battery and network beforehand.",
@@ -297,7 +297,8 @@
     "builtWith": "Built with React, deployed on Vercel.",
     "bestinet": "TOTP authenticator",
     "baglock": "Fingerprint bag lock",
-    "silentSupport": "Silent Support"
+    "silentSupport": "Silent Support",
+    "movieGenre": "Movie Genre Predictor"
   },
   "uses": {
     "headingPre": "What I",
@@ -382,7 +383,9 @@
     "notFound": "404 · Zariff Danial",
     "notFoundDesc": "The page you are looking for does not exist.",
     "silentSupport": "Silent Support Case Study · Zariff Danial",
-    "silentSupportDesc": "Case study of Silent Support, Zariff Danial's React Native app: a calm reply at 0 ms, AI only within 2.5 s, a server-side tone filter and local-first sync."
+    "silentSupportDesc": "Case study of Silent Support, Zariff Danial's React Native app: a calm reply at 0 ms, AI only within 2.5 s, a server-side tone filter and local-first sync.",
+    "movieGenre": "Movie Genre Predictor Case Study · Zariff Danial",
+    "movieGenreDesc": "Case study: Zariff Danial's Movie Genre Predictor, a scikit-learn model that runs offline in plain Dart in a Flutter app, tested to match Python's answers."
   },
   "caseStudy": {
     "englishOnly": "This case study is available in English only.",

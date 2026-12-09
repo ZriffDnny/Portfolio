@@ -22,6 +22,12 @@ export const caseStudies = [
       "My React Native app: a calm, written reply at once, and an AI reply only if it arrives within 2.5 seconds.",
   },
   {
+    path: "/movie-genre-predictor",
+    title: "Movie Genre Predictor",
+    teaser:
+      "A model trained in Python that runs in plain Dart, offline on a phone, and gives the same answers.",
+  },
+  {
     path: "/baglock",
     title: "Anti-theft fingerprint bag lock",
     teaser:
