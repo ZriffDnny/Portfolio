@@ -1,6 +1,6 @@
 import { useState, useEffect, useCallback, useRef } from "react";
 import { NavLink, Link, useLocation } from "react-router-dom";
-import { AnimatePresence, motion } from "framer-motion";
+import { AnimatePresence, m } from "framer-motion";
 import { FiSun, FiMoon, FiGithub, FiLinkedin, FiMail } from "react-icons/fi";
 import { useTranslation } from "react-i18next";
 import { useTheme } from "../contexts/ThemeContext";
@@ -245,7 +245,7 @@ function NavBar({ onMenuChange, resumeIntent }) {
           the key handler above keeps Tab on the header actions and the menu. */}
       <AnimatePresence>
         {open && (
-          <motion.div
+          <m.div
             ref={menuRef}
             id="mobile-menu"
             className="menu"
@@ -256,14 +256,14 @@ function NavBar({ onMenuChange, resumeIntent }) {
             exit={{ opacity: 0 }}
             transition={{ duration: 0.25, ease: EASE }}
           >
-            <motion.ul
+            <m.ul
               className="menu__list"
               initial="hidden"
               animate="show"
               variants={{ hidden: {}, show: { transition: { staggerChildren: 0.06, delayChildren: 0.05 } } }}
             >
               {LINKS.map(({ to, key, end }, i) => (
-                <motion.li
+                <m.li
                   key={key}
                   variants={{
                     hidden: { opacity: 0, y: 14 },
@@ -280,9 +280,9 @@ function NavBar({ onMenuChange, resumeIntent }) {
                     <span>{t(`navbar.${key}`)}</span>
                     <span className="menu__index">0{i + 1}</span>
                   </NavLink>
-                </motion.li>
+                </m.li>
               ))}
-            </motion.ul>
+            </m.ul>
 
             <div className="menu__secondary">
               <Link to="/uses" onClick={close}>
@@ -321,7 +321,7 @@ function NavBar({ onMenuChange, resumeIntent }) {
               </div>
               <span className="mono text-3 small">{t("navbar.locationLine")}</span>
             </div>
-          </motion.div>
+          </m.div>
         )}
       </AnimatePresence>
     </>

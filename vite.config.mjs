@@ -323,7 +323,15 @@ export default defineConfig({
         codeSplitting: {
           groups: [
             { name: "react", test: pkg(["react", "react-dom", "scheduler"]) },
-            { name: "motion", test: pkg(["framer-motion", "motion-dom", "motion-utils"]) },
+            // entriesAware splits the group by the chunks that use each
+            // module, so the layout and drag code that only /project loads
+            // (LazyMotion with domMax in Projects.jsx) stays out of the
+            // motion chunk every page downloads.
+            {
+              name: "motion",
+              test: pkg(["framer-motion", "motion-dom", "motion-utils"]),
+              entriesAware: true,
+            },
             { name: "i18n", test: pkg(["i18next", "react-i18next", "i18next-browser-languagedetector"]) },
           ],
         },

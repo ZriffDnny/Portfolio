@@ -1,4 +1,4 @@
-import { motion } from "framer-motion";
+import { m } from "framer-motion";
 
 const EASE = [0.22, 1, 0.36, 1];
 
@@ -13,7 +13,7 @@ export function Reveal({
   as = "div",
   ...rest
 }) {
-  const Tag = motion[as] || motion.div;
+  const Tag = m[as] || m.div;
   return (
     <Tag
       className={className}
@@ -38,7 +38,7 @@ export function Stagger({
   once = true,
   ...rest
 }) {
-  const Tag = motion[as] || motion.div;
+  const Tag = m[as] || m.div;
   return (
     <Tag
       className={className}
@@ -57,7 +57,7 @@ export function Stagger({
 }
 
 export function StaggerItem({ children, y = 18, className, as = "div", ...rest }) {
-  const Tag = motion[as] || motion.div;
+  const Tag = m[as] || m.div;
   return (
     <Tag
       className={className}
