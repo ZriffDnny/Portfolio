@@ -1,7 +1,7 @@
 import baglock from "../Assets/Projects/baglock.svg";
 import bookstore from "../Assets/Projects/bookstore.webp";
 import bestinet from "../Assets/Projects/bestinet.svg";
-import { mytaxScreens, silentSupportScreens, halalSajiScreens } from "./screenshots";
+import { mytaxScreens, silentSupportScreens, halalSajiScreens, movieGenreScreens } from "./screenshots";
 
 // Single source of truth for the project list. Copy lives in the locale
 // files as projects.<id>_title and projects.<id>_desc.
@@ -13,6 +13,7 @@ import { mytaxScreens, silentSupportScreens, halalSajiScreens } from "./screensh
 // imgKind: "phone" renders the image inside a PhoneFrame (portrait shots).
 // imgFit:  "cover" for card art drawn at 16:10, "contain" for mockup PNGs.
 // coursework: "fyp" or "team" labels university work (projects.<kind>Badge).
+// liveLink: a hosted demo, offered beside the code link (projects.tryLive).
 export const projects = [
   {
     id: "mytax",
@@ -44,6 +45,17 @@ export const projects = [
     imgKind: "phone",
     personal: true,
     tags: ["Flutter", "Dart", "Provider", "Firestore", "Geolocator"],
+  },
+  {
+    // A 2026 project; link only this repository.
+    id: "moviegenre",
+    category: "mobile",
+    img: movieGenreScreens[0],
+    imgKind: "phone",
+    personal: true,
+    tags: ["Flutter", "Dart", "Python", "scikit-learn", "NLP"],
+    ghLink: "https://github.com/ZriffDnny/movie-genre-predictor",
+    liveLink: "https://zriffdnny.github.io/movie-genre-predictor/",
   },
   {
     id: "bestinet",

@@ -250,7 +250,7 @@
     }
   },
   "projects": {
-    "intro": "Aplikasi yang sedang beroperasi, kerja syarikat, dua aplikasi peribadi dan projek universiti yang menjadi titik permulaan saya.",
+    "intro": "Aplikasi yang sedang beroperasi, kerja syarikat, tiga aplikasi peribadi dan projek universiti yang menjadi titik permulaan saya.",
     "filterAll": "Semua",
     "filterWeb": "Web",
     "filterMobile": "Mudah Alih",
@@ -267,6 +267,8 @@
     "silentsupport_desc": "Ruang peribadi untuk meluahkan rasa apabila hati terasa berat dan kata-kata sukar dicari. Ketik salah satu daripada lapan perasaan, dan respons tenang yang telah disediakan akan muncul serta-merta; balasan AI baharu pada tahap yang sama hanya menggantikannya jika balasan itu tiba dalam masa 2.5 saat dan lulus penapis nada di pelayan.",
     "halalsaji_title": "HalalSaji",
     "halalsaji_desc": "Aplikasi untuk mencari makanan halal berdekatan dan melihat bagaimana setiap tempat disahkan. Bersijil Halal dan Milik Muslim dipaparkan sebagai dua lencana berasingan, kerana yang satu tidak menjamin yang satu lagi, dan sijil yang telah tamat tempoh serta tempat yang masih menunggu semakan turut ditandakan. Anda boleh mencari, menapis mengikut status halal, masakan, jenis daging atau waktu operasi, menyimpan kegemaran di telefon dan membuka lokasi di Google Maps. Borang untuk mencadangkan restoran atau melaporkan maklumat yang salah dibina supaya tidak boleh mengubah status halal dengan sendirinya. Dibina pada Jun 2026 dengan Flutter dan Provider, bersama lapisan data Firestore baca sahaja yang sudah sedia; buat masa ini ia menggunakan data contoh.",
+    "moviegenre_title": "Peramal Genre Filem",
+    "moviegenre_desc": "Tampal plot sebuah filem dan dapatkan genre yang berkemungkinan, setiap satu bersama perkataan yang menjadi petunjuknya. Saya melatih model ini dalam Python dengan scikit-learn: TF-IDF dan satu regresi logistik bagi setiap satu daripada 15 genre, menggunakan 38,397 ringkasan plot Wikipedia daripada CMU Movie Summary Corpus, yang dibahagikan kepada set latihan, pengesahan dan ujian. Pemberat model dieksport ke JSON dan dijalankan dengan Dart biasa dalam aplikasi Flutter, jadi ia boleh meramal di telefon tanpa sambungan internet, atau dalam pelayar tanpa teks anda dihantar ke mana-mana, dan ujian menyemak bahawa Python dan Dart memberikan jawapan yang sama. Dibina pada Oktober 2026, kembali kepada topik projek kemuncak bootcamp saya pada 2024.",
     "baglock_title": "Kunci Beg Cap Jari Anti-Kecurian",
     "baglock_desc": "Projek tahun akhir saya: beg yang terbuka dengan cap jari dan meminta bantuan apabila cap jari itu tidak dikenali. Satu cap jari berdaftar mengawal servo, satu sentuhan membuka kunci dan sentuhan berikutnya mengunci semula. Tanpa skrin, buzzer sahaja yang bercakap, dengan bunyi bip berbeza ketika sistem dihidupkan, cap jari diambil, padanan berjaya dan padanan gagal. Selepas tiga padanan gagal berturut-turut, ia membunyikan penggera, membaca modul GPS dan menghantar dua SMS ke nombor yang ditetapkan, amaran ringkas dahulu, kemudian koordinat hingga enam tempat perpuluhan. Arduino Uno tidak boleh mendengar tiga port SoftwareSerial serentak, jadi ia membuka setiap satu secara bergilir dan menghidupkan semula sensor cap jari selepas itu.",
     "bookstore_title": "Kedai Buku",
@@ -275,6 +277,7 @@
     "featuredCta": "Baca kajian kes",
     "viewCode": "Lihat kod",
     "noRepo": "Tiada repositori awam",
+    "tryLive": "Cuba dalam pelayar anda",
     "productionBadge": "Sedang beroperasi",
     "mytax_title": "MyTax",
     "mytax_desc": "Aplikasi rasmi pemfailan cukai pendapatan Malaysia, digunakan oleh pembayar cukai di seluruh negara. Saya merupakan satu-satunya pembangun mudah alih aplikasi ini untuk iOS dan Android, serta untuk pangkalan kod HMS berasingan yang diterbitkan di Huawei AppGallery. Pembetulan saya disertakan dalam empat keluaran iOS sepanjang sepuluh hari ketika musim pemfailan 2026 dibuka, dan saya memindahkan penghantaran pemberitahuan tolak di pelayan ke API HTTP v1 Firebase Cloud Messaging, serta menambah siaran mengikut topik dalam aplikasi dan pemberitahuan bergambar untuk Android."
