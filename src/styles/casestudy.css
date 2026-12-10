@@ -265,8 +265,16 @@
 .cs-block .prose + .cs-press-list,
 .cs-block .prose + .cs-trace,
 .cs-block .prose + .cs-block__cta,
+.cs-block .cs-list + .cs-block__cta,
 .cs-block .cs-list + .prose {
   margin-top: var(--s-6);
+}
+
+/* Links that close a block: a row that wraps to a column on narrow screens */
+.cs-block__cta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-3) var(--s-6);
 }
 
 /* Technical stack groups */
