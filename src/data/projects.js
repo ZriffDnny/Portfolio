@@ -13,7 +13,8 @@ import { mytaxScreens, silentSupportScreens, halalSajiScreens, movieGenreScreens
 // imgKind: "phone" renders the image inside a PhoneFrame (portrait shots).
 // imgFit:  "cover" for card art drawn at 16:10, "contain" for mockup PNGs.
 // coursework: "fyp" or "team" labels university work (projects.<kind>Badge).
-// liveLink: a hosted demo, offered beside the code link (projects.tryLive).
+// liveLink: a hosted demo, offered beside the case study or code link
+// (projects.tryLive).
 export const projects = [
   {
     id: "mytax",
