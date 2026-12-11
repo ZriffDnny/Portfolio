@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8" />
-<title>Zariff Danial, Mobile Developer (Flutter and Dart)</title>
+<title>Zariff Danial, Flutter Developer (iOS and Android)</title>
 <meta name="author" content="Zariff Danial" />
 <meta name="description" content="Resume of Zariff Danial, mobile developer in Klang, Selangor. Flutter and Dart. Sole mobile developer on MyTax, Malaysia's official tax filing app." />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -120,10 +120,13 @@
   /* nowrap: a URL split over two lines becomes two link annotations */
   .project__link { color: var(--accent); white-space: nowrap; }
 
-  /* ---- Key/value lists (skills, certifications) ------------------ */
-  .kv { display: grid; grid-template-columns: 24mm 1fr; column-gap: 3mm; row-gap: 0.6mm; }
-  .kv dt { font-family: var(--display); font-weight: 700; font-size: 8.6pt; color: var(--muted); padding-top: 0.4mm; }
-  .kv dd { color: var(--ink); }
+  /* ---- Key/value lines (skills, certifications) ------------------
+     Each row is one paragraph with its label run in, not a two-column
+     grid or a hanging indent: extractors that split text into blocks at
+     wide horizontal gaps (poppler) detach a column of labels from the
+     values beside it. */
+  .kv p + p { margin-top: 0.6mm; }
+  .kv__label { font-weight: 700; }
 
 </style>
 </head>
@@ -131,7 +134,7 @@
 
 <header class="head">
   <h1 class="head__name">Zariff Danial</h1>
-  <p class="head__title">Mobile Developer (Flutter and Dart)</p>
+  <p class="head__title">Flutter Developer (iOS and Android)</p>
   <p class="head__contact">
     <span>Klang, Selangor, Malaysia</span>
     <span><a href="mailto:zariffdanial.zul@gmail.com">zariffdanial.zul@gmail.com</a></span>
@@ -224,20 +227,14 @@
 
 <section>
   <h2>Skills</h2>
-  <dl class="kv">
-    <dt>Mobile</dt>
-    <dd>Flutter, Dart, Provider, GetX, Firebase Messaging, Huawei HMS (Push Kit), REST APIs (Dio), flutter_secure_storage, biometric login (local_auth), push notifications, TOTP (RFC 6238), App Store, Google Play and AppGallery releases</dd>
-    <dt>Languages</dt>
-    <dd>Dart, JavaScript, TypeScript, Python, C++, PHP, Java, SQL, HTML, CSS</dd>
-    <dt>Web and data</dt>
-    <dd>React, React Native (Expo), Node.js, MySQL, Supabase, scikit-learn, pandas, NLP</dd>
-    <dt>Tools</dt>
-    <dd>Git, GitHub, Android Studio, VS Code, Postman, Figma, Gradle, npm</dd>
-    <dt>AI tools</dt>
-    <dd>Claude Code (CLAUDE.md rules, skills, MCP servers), ChatGPT for planning and review</dd>
-    <dt>Spoken</dt>
-    <dd>Bahasa Malaysia (native), English (fluent, spoken and written)</dd>
-  </dl>
+  <div class="kv">
+    <p><span class="kv__label">Mobile:</span> Flutter, Dart, Provider, GetX, Firebase Messaging, Huawei HMS (Push Kit), REST APIs (Dio), flutter_secure_storage, biometric login (local_auth), push notifications, TOTP (RFC 6238), App Store, Google Play and AppGallery releases</p>
+    <p><span class="kv__label">Languages:</span> Dart, JavaScript, TypeScript, Python, C++, PHP, Java, SQL, HTML, CSS</p>
+    <p><span class="kv__label">Web and data:</span> React, React Native (Expo), Node.js, MySQL, Supabase, scikit-learn, pandas, NLP</p>
+    <p><span class="kv__label">Tools:</span> Git, GitHub, Android Studio, VS Code, Postman, Figma, Gradle, npm</p>
+    <p><span class="kv__label">AI tools:</span> Claude Code (CLAUDE.md rules, skills, MCP servers), ChatGPT for planning and review</p>
+    <p><span class="kv__label">Spoken:</span> Bahasa Malaysia (native), English (fluent, spoken and written)</p>
+  </div>
 </section>
 
 <section>
@@ -262,14 +259,11 @@
 
 <section>
   <h2>Certifications</h2>
-  <dl class="kv">
-    <dt>Nov 2026</dt>
-    <dd>IBM iOS and Android Mobile App Developer Professional Certificate (14 courses, including Flutter)</dd>
-    <dt>Oct 2026</dt>
-    <dd>Meta Android Developer Professional Certificate and Meta iOS UI Development Specialization</dd>
-    <dt>Oct 2025</dt>
-    <dd>Meta Front-End Developer Professional Certificate and CompTIA Tech+</dd>
-  </dl>
+  <div class="kv">
+    <p><span class="kv__label">Nov 2026:</span> IBM iOS and Android Mobile App Developer Professional Certificate (14 courses, including Flutter)</p>
+    <p><span class="kv__label">Oct 2026:</span> Meta Android Developer Professional Certificate and Meta iOS UI Development Specialization</p>
+    <p><span class="kv__label">Oct 2025:</span> Meta Front-End Developer Professional Certificate and CompTIA Tech+</p>
+  </div>
 </section>
 
 </body>

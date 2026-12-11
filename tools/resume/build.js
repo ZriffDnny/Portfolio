@@ -40,7 +40,7 @@ const pdfPath = path.resolve(here, "../../public/Zariff-Danial-Resume.pdf");
 const previewPath = path.resolve(here, "preview.png");
 
 const META = {
-  title: "Zariff Danial, Mobile Developer (Flutter and Dart)",
+  title: "Zariff Danial, Flutter Developer (iOS and Android)",
   author: "Zariff Danial",
   subject: "Resume of Zariff Danial, a Flutter and Dart mobile developer in Klang, Selangor, Malaysia",
   keywords: [
