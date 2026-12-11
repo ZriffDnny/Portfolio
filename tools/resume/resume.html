@@ -164,6 +164,7 @@
       <li>Maintain a Flutter codebase for iOS and Android and a separate HMS codebase for Huawei that uses Huawei Push Kit in place of Firebase Messaging, kept in sync on UX, API integration and localisation.</li>
       <li>Fixed refund and audit status screens and login prompts across four iOS releases in ten days as 2026 filing opened. Moved server push to the FCM HTTP v1 API; added topic broadcasts and Android image notifications.</li>
       <li>Cleared 200+ analyzer warnings per codebase; added CI, pre-push checks and first unit tests to both. Upgraded all three builds, moving 25+ dependencies up a major version, for Google Play's API 36 target and 16 KB page size (May 2026).</li>
+      <li>Fixed silent regressions found by auditing past changes (e-Filing, e-TT slips, QR scans); fitted logins to Huawei foldables.</li>
     </ul>
   </article>
 
@@ -175,7 +176,7 @@
     <p class="entry__where"><strong>Bestinet Sdn Bhd</strong>, R&amp;D department, Cyberjaya, Selangor. Hybrid. Khazanah K-Youth placement via Aisling Group.</p>
     <ul>
       <li><span>Took over a broken <a class="project__link" href="https://zariffdanial.vercel.app/bestinet">TOTP feature</a> in an internal Flutter authenticator app and got one-time codes displaying correctly.</span></li>
-      <li>Traced the failure to two defects: a controller init routine never called from the view layer, and an invalid type cast on a secure-storage read that threw on already-enrolled devices.</li>
+      <li>Traced it to two defects: an init routine never called from the view, and a bad type cast on a secure-storage read.</li>
       <li>Added error handling and early returns on failed device or secret-key lookups, so a missing key never produces a code.</li>
       <li>Built the authenticator screen in GetX to a supplied design (30-second countdown ring, digit-by-digit code), kept the existing tap to copy, and applied the same branding to the app shell and login screen.</li>
     </ul>
@@ -188,8 +189,7 @@
     </div>
     <p class="entry__where"><strong>Pantai Hospital Klang</strong>, IT department, Klang, Selangor. On-site.</p>
     <ul>
-      <li>Resolved hardware and software problems for doctors and staff across most departments, and set up workstations.</li>
-      <li>Trained new staff on the newly launched MyHealth360 patient app and promoted it to patients at an in-hospital booth.</li>
+      <li>Resolved hardware and software problems, set up workstations and trained staff on the new MyHealth360 patient app.</li>
     </ul>
   </article>
 </section>
