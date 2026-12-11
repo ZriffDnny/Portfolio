@@ -73,10 +73,10 @@ const facts = [
   ["Live since", "January 2023"],
   ["Min OS", "iOS 15+ · Android 9 (API 28)+"],
   ["Distribution", "iOS · Android · Huawei AppGallery (HMS)"],
-  ["App size", "About 220 MB on iOS, 290 MB on AppGallery"],
+  ["App size", "About 220 MB on iOS, 320 MB on AppGallery"],
   [
     "Current version",
-    "1.0.54 (App Store) · 1.0.57 (Google Play) · 1.0.55 (AppGallery)",
+    "1.0.54 (App Store) · 1.0.57 (Google Play) · 1.0.56 (AppGallery)",
   ],
   ["Latest release", "December 2026"],
   ["Release record", "15 App Store releases, February to December 2026"],
@@ -377,6 +377,27 @@ function MyTaxCaseStudy() {
                   <strong>Bug fixes.</strong>{" "}
                   I fixed 15+ user-facing defects in a single release, live on
                   the App Store, Google Play and AppGallery since October 2026.
+                </li>
+                <li>
+                  <strong>Quiet breaks, found and fixed.</strong>{" "}
+                  In November 2026 I found that the submit button in
+                  e-Filing&apos;s acknowledgement receipt did nothing on
+                  Android. I traced it to an earlier upgrade, then went back
+                  through my earlier changes the same way and fixed what they
+                  had quietly broken: printing e-TT payment slips, an e-TCC
+                  QR scanner that kept repeating its request, and a biometric
+                  login regression. I checked each fix on a phone and printed
+                  a real e-TT slip on the live service. The fixes were live
+                  by December 2026 on every store that needed them.
+                </li>
+                <li>
+                  <strong>Foldable screens.</strong>{" "}
+                  Huawei, through LHDN, reported black bars around the login
+                  page of a new foldable phone. I reproduced them on an
+                  emulator set to the phone&apos;s screen size and made the
+                  welcome and login pages fill the screen folded and
+                  unfolded, in both codebases. The fix was live on all three
+                  stores by December 2026.
                 </li>
               </ul>
             </Block>

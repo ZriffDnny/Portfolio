@@ -186,7 +186,8 @@
       "b3": "Menaik taraf binaan iOS, Android dan Huawei serta mengemas kini 25+ kebergantungan ke versi major baharu bagi memenuhi sasaran API 36 dan keperluan halaman memori 16 KB yang ditetapkan Google Play. Naik taraf ini dilancarkan pada Mei 2026.",
       "b4": "Memindahkan penghantaran pemberitahuan tolak di pelayan ke API HTTP v1 Firebase Cloud Messaging, serta menambah siaran mengikut topik dalam aplikasi dan pemberitahuan bergambar untuk Android.",
       "b5": "Membersihkan lebih 200 amaran analisis statik dalam setiap pangkalan kod mudah alih, dan menambah aliran kerja CI, semakan pra-push serta ujian unit pertama pada kedua-duanya.",
-      "b6": "Memastikan teks Bahasa Malaysia dan Bahasa Inggeris selaras dengan platform web, dan mengintegrasikan endpoint REST baharu sebaik sahaja pasukan backend melancarkannya."
+      "b6": "Memastikan teks Bahasa Malaysia dan Bahasa Inggeris selaras dengan platform web, dan mengintegrasikan endpoint REST baharu sebaik sahaja pasukan backend melancarkannya.",
+      "b7": "Mendapati butang e-Filing yang tidak berfungsi pada Android berpunca daripada satu naik taraf terdahulu, kemudian menyemak perubahan yang terdahulu dan membaiki apa yang rosak tanpa disedari, termasuk cetakan slip bayaran e-TT dan pengimbas kod QR e-TCC yang menghantar permintaan berulang kali. Turut menjadikan halaman log masuk memenuhi skrin telefon boleh lipat Huawei. Semuanya sudah dilancarkan menjelang Disember 2026."
     },
     "bestinet": {
       "role": "Mobile Application Developer",
