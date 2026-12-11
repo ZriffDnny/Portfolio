@@ -6,15 +6,9 @@ import Timeline from "./Timeline";
 // mono labels rendered as a chip row under the bullets. `meta: false` skips the
 // meta line for an entry that has none in either locale.
 const items = [
-  {
-    key: "peoplelogy",
-    bullets: ["b1", "b2"],
-    tags: ["t1", "t2", "t3"],
-    // No meta line for the bootcamp. i18next hands back the key itself for an
-    // empty string, which put "education.peoplelogy.meta" on the page, so an
-    // entry without one says so here instead of carrying an empty string.
-    meta: false,
-  },
+  // The bootcamp's meta line names its two certificates of completion, as
+  // printed on the certificates Zariff supplied in December 2026.
+  { key: "peoplelogy", bullets: ["b1", "b2"], tags: ["t1", "t2", "t3"] },
   {
     key: "uitm",
     bullets: ["b1", "b2", "b3", "b4"],
