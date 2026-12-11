@@ -136,6 +136,19 @@ describe("locale files", () => {
     }
     expect(mismatched).toEqual([]);
   });
+
+  // i18next treats an empty string as missing and renders the key in its
+  // place, as "education.peoplelogy.meta" once did on About. A line with no
+  // copy is left out of both files, and its component skips it.
+  it("leave no value empty", () => {
+    const empty = [];
+    for (const [lang, flat] of [["en", en], ["ms", ms]]) {
+      for (const [key, value] of flat) {
+        if (typeof value === "string" && value.trim() === "") empty.push(`${key} in ${lang}.json`);
+      }
+    }
+    expect(empty).toEqual([]);
+  });
 });
 
 describe("copy", () => {
