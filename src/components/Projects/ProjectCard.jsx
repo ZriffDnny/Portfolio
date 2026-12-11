@@ -75,16 +75,29 @@ function ProjectCard({ project, variant = "default", clamp = 0, priority = false
     );
   }
 
+  // A hosted demo is offered on every card that has one, beside the case
+  // study link or the code link.
+  const live = liveLink && (
+    <a href={liveLink} target="_blank" rel="noopener noreferrer" className="link-arrow">
+      <FiExternalLink aria-hidden="true" /> {t("projects.tryLive")}
+    </a>
+  );
+
   let cta;
   if (caseStudy) {
-    cta = wide ? (
-      <Button to={caseStudy} variant="soft" size="sm" icon={<FiArrowRight />} iconArrow>
-        {t("projects.featuredCta")}
-      </Button>
-    ) : (
-      <Link to={caseStudy} className="link-arrow">
-        {t("projects.featuredCta")} <FiArrowRight aria-hidden="true" />
-      </Link>
+    cta = (
+      <>
+        {wide ? (
+          <Button to={caseStudy} variant="soft" size="sm" icon={<FiArrowRight />} iconArrow>
+            {t("projects.featuredCta")}
+          </Button>
+        ) : (
+          <Link to={caseStudy} className="link-arrow">
+            {t("projects.featuredCta")} <FiArrowRight aria-hidden="true" />
+          </Link>
+        )}
+        {live}
+      </>
     );
   } else if (ghLink) {
     cta = (
@@ -92,11 +105,7 @@ function ProjectCard({ project, variant = "default", clamp = 0, priority = false
         <a href={ghLink} target="_blank" rel="noopener noreferrer" className="link-arrow">
           <FiGithub aria-hidden="true" /> {t("projects.viewCode")}
         </a>
-        {liveLink && (
-          <a href={liveLink} target="_blank" rel="noopener noreferrer" className="link-arrow">
-            <FiExternalLink aria-hidden="true" /> {t("projects.tryLive")}
-          </a>
-        )}
+        {live}
       </>
     );
   } else {

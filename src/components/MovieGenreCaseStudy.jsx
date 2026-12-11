@@ -1,7 +1,7 @@
 import { useTranslation } from "react-i18next";
 import { Link } from "react-router-dom";
 import { FiExternalLink, FiGithub } from "react-icons/fi";
-import { Container, Section, StaggerItem, PhoneFrame } from "./ui";
+import { Button, Container, Section, StaggerItem, PhoneFrame } from "./ui";
 import {
   Block,
   CaseStudyEnd,
@@ -175,6 +175,12 @@ function MovieGenreCaseStudy() {
                 </dd>
               </div>
             </dl>
+            {/* The live demo sits where /mytax puts its store buttons. */}
+            <div className="cs-stores cs-rise">
+              <Button href={LIVE} variant="soft" icon={<FiExternalLink />} iconPosition="start">
+                Try it in your browser
+              </Button>
+            </div>
             <p className="text-3 small cs-caption cs-rise">
               Written from the public repository: the training code and its
               saved results, the Flutter app, both test suites and the study
