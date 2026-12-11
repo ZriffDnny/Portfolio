@@ -2,6 +2,14 @@ import { Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import { Container, Section, Chip, Reveal } from "../ui";
 import photo from "../../Assets/me-1254.webp";
+import photo840 from "../../Assets/me-840.webp";
+import photo420 from "../../Assets/me-420.webp";
+
+// The photo is never wider than about 405 CSS px (the aside on desktop, and
+// capped at 400px on narrower screens), so a phone at 2x takes the 840w
+// rendition and only a 3x screen needs the 1254 px original. Without this the
+// original went to every screen, and it was the About page's largest paint.
+const PHOTO_SIZES = "(max-width: 899px) min(400px, 100vw), 405px";
 
 // Jump links under the intro. Each id is the id of a <Section> further down
 // About (see About.jsx); the label keys live under about.toc*. Rendered as
@@ -78,6 +86,8 @@ function AboutCard() {
             <img
               className="about-aside__photo"
               src={photo}
+              srcSet={`${photo420} 420w, ${photo840} 840w, ${photo} 1254w`}
+              sizes={PHOTO_SIZES}
               width="1254"
               height="1254"
               alt={t("aboutCard.intro_name")}

@@ -3,12 +3,17 @@ import { Container, Section, SectionHeading } from "../ui";
 import Timeline from "./Timeline";
 
 // Copy lives under education.<key>.* in the locale files. `tags` are the short
-// mono labels rendered as a chip row under the bullets.
+// mono labels rendered as a chip row under the bullets. `meta: false` skips the
+// meta line for an entry that has none in either locale.
 const items = [
   {
     key: "peoplelogy",
     bullets: ["b1", "b2"],
     tags: ["t1", "t2", "t3"],
+    // No meta line for the bootcamp. i18next hands back the key itself for an
+    // empty string, which put "education.peoplelogy.meta" on the page, so an
+    // entry without one says so here instead of carrying an empty string.
+    meta: false,
   },
   {
     key: "uitm",
@@ -21,12 +26,12 @@ const items = [
 function Education() {
   const { t } = useTranslation();
 
-  const entries = items.map(({ key, bullets = [], tags = [] }) => ({
+  const entries = items.map(({ key, bullets = [], tags = [], meta = true }) => ({
     id: key,
     period: t(`education.${key}.period`),
     role: t(`education.${key}.role`),
     company: t(`education.${key}.company`),
-    meta: t(`education.${key}.meta`),
+    meta: meta ? t(`education.${key}.meta`) : "",
     bullets: bullets.map((b) => t(`education.${key}.${b}`)),
     tags: tags.map((tag) => t(`education.${key}.${tag}`)),
     tagsLabel: t("education.topicsLabel"),
