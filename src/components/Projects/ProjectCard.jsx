@@ -33,6 +33,7 @@ function ProjectCard({ project, variant = "default", clamp = 0, priority = false
     liveLink,
     caseStudy,
     personal,
+    inDevelopment,
     proprietary,
     production,
     coursework,
@@ -44,6 +45,7 @@ function ProjectCard({ project, variant = "default", clamp = 0, priority = false
 
   let badge = null;
   if (production) badge = <Chip tone="accent">{t("projects.productionBadge")}</Chip>;
+  else if (inDevelopment) badge = <Chip>{t("projects.inDevelopmentBadge")}</Chip>;
   else if (personal) badge = <Chip>{t("projects.personalBadge")}</Chip>;
   else if (proprietary) badge = <Chip>{t("projects.proprietaryBadge")}</Chip>;
   else if (coursework) badge = <Chip>{t(`projects.${coursework}Badge`)}</Chip>;
