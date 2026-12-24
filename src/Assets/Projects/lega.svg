@@ -1,0 +1,45 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1280' height='800' viewBox='0 0 1280 800' role='img' aria-label='A tax relief statement: the Lega receipt mascot above three reliefs, each with a bar showing how much of its yearly limit is used'>
+  <defs>
+    <radialGradient id='desk' gradientUnits='userSpaceOnUse' cx='640' cy='300' r='520'>
+      <stop offset='0' stop-color='#4A1838'/>
+      <stop offset='0.55' stop-color='#241A2B'/>
+      <stop offset='1' stop-color='#17151C'/>
+    </radialGradient>
+    <linearGradient id='paper' x1='0' y1='0' x2='0' y2='1'>
+      <stop offset='0%' stop-color='#2E2333'/>
+      <stop offset='100%' stop-color='#1E1922'/>
+    </linearGradient>
+  </defs>
+
+  <rect width='1280' height='800' fill='none'/>
+
+  <ellipse cx='640' cy='742' rx='232' ry='24' fill='#000000' opacity='0.20'/>
+
+  <rect x='340' y='96' width='600' height='608' rx='48' fill='url(#desk)' stroke='#4A3550' stroke-width='2'/>
+
+  <g transform='translate(640 222) scale(2.6) translate(-36 -36)'>
+    <path fill='#FF2E93' fill-rule='evenodd' transform='translate(-18 -18) rotate(-8 54 54)' d='M37 30A3 3 0 0 1 40 27H68A3 3 0 0 1 71 30V81L68.17 78.17L65.33 81L62.5 78.17L59.67 81L56.83 78.17L54 81L51.17 78.17L48.33 81L45.5 78.17L42.67 81L39.83 78.17L37 81ZM52.05 40.2A5.6 5.6 0 0 0 42.35 40.2A1.55 1.55 0 0 0 45.04 41.75A2.5 2.5 0 0 1 49.36 41.75A1.55 1.55 0 0 0 52.05 40.2ZM65.65 40.2A5.6 5.6 0 0 0 55.95 40.2A1.55 1.55 0 0 0 58.64 41.75A2.5 2.5 0 0 1 62.96 41.75A1.55 1.55 0 0 0 65.65 40.2ZM62.48 48.8A10 10 0 0 1 45.52 48.8A1.5 1.5 0 0 1 48.06 47.21A7 7 0 0 0 59.94 47.21A1.5 1.5 0 0 1 62.48 48.8ZM44.7 57.6H63.3A1.7 1.7 0 0 1 65 59.3A1.7 1.7 0 0 1 63.3 61H44.7A1.7 1.7 0 0 1 43 59.3A1.7 1.7 0 0 1 44.7 57.6ZM44.7 64.2H54.94A1.7 1.7 0 0 1 56.64 65.9A1.7 1.7 0 0 1 54.94 67.6H44.7A1.7 1.7 0 0 1 43 65.9A1.7 1.7 0 0 1 44.7 64.2Z'/>
+  </g>
+
+  <rect x='392' y='392' width='496' height='272' rx='24' fill='url(#paper)' stroke='#4A3550' stroke-width='2'/>
+
+  <g fill='#3A2C40'>
+    <rect x='432' y='436' width='416' height='16' rx='8'/>
+    <rect x='432' y='508' width='416' height='16' rx='8'/>
+    <rect x='432' y='580' width='416' height='16' rx='8'/>
+  </g>
+  <g fill='#FF2E93'>
+    <rect x='432' y='436' width='312' height='16' rx='8'/>
+    <rect x='432' y='508' width='158' height='16' rx='8'/>
+  </g>
+  <rect x='432' y='580' width='376' height='16' rx='8' fill='#F5C2DA'/>
+
+  <g fill='#6E5A75'>
+    <rect x='432' y='466' width='132' height='10' rx='5'/>
+    <rect x='432' y='538' width='96' height='10' rx='5'/>
+    <rect x='432' y='610' width='164' height='10' rx='5'/>
+    <rect x='776' y='466' width='72' height='10' rx='5'/>
+    <rect x='776' y='538' width='72' height='10' rx='5'/>
+    <rect x='776' y='610' width='72' height='10' rx='5'/>
+  </g>
+</svg>

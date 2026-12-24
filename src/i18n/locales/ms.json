@@ -251,7 +251,7 @@
     }
   },
   "projects": {
-    "intro": "Aplikasi yang sedang beroperasi, kerja syarikat, tiga aplikasi peribadi dan projek universiti yang menjadi titik permulaan saya.",
+    "intro": "Aplikasi yang sedang beroperasi, kerja syarikat, empat aplikasi peribadi dan projek universiti yang menjadi titik permulaan saya.",
     "filterAll": "Semua",
     "filterWeb": "Web",
     "filterMobile": "Mudah Alih",
@@ -259,6 +259,7 @@
     "emptyTitle": "Tiada apa-apa di sini",
     "emptyDesc": "Tiada projek dalam kategori ini lagi. Nantikan!",
     "personalBadge": "Projek peribadi",
+    "inDevelopmentBadge": "Dalam pembangunan · belum dikeluarkan",
     "proprietaryBadge": "Kerja syarikat · kod milik syarikat",
     "fypBadge": "Projek tahun akhir",
     "teamBadge": "Projek berkumpulan universiti",
@@ -281,7 +282,9 @@
     "tryLive": "Cuba dalam pelayar anda",
     "productionBadge": "Sedang beroperasi",
     "mytax_title": "MyTax",
-    "mytax_desc": "Aplikasi rasmi pemfailan cukai pendapatan Malaysia, digunakan oleh pembayar cukai di seluruh negara. Saya merupakan satu-satunya pembangun mudah alih aplikasi ini untuk iOS dan Android, serta untuk pangkalan kod HMS berasingan yang diterbitkan di Huawei AppGallery. Pembetulan saya disertakan dalam empat keluaran iOS sepanjang sepuluh hari ketika musim pemfailan 2026 dibuka, dan saya memindahkan penghantaran pemberitahuan tolak di pelayan ke API HTTP v1 Firebase Cloud Messaging, serta menambah siaran mengikut topik dalam aplikasi dan pemberitahuan bergambar untuk Android."
+    "mytax_desc": "Aplikasi rasmi pemfailan cukai pendapatan Malaysia, digunakan oleh pembayar cukai di seluruh negara. Saya merupakan satu-satunya pembangun mudah alih aplikasi ini untuk iOS dan Android, serta untuk pangkalan kod HMS berasingan yang diterbitkan di Huawei AppGallery. Pembetulan saya disertakan dalam empat keluaran iOS sepanjang sepuluh hari ketika musim pemfailan 2026 dibuka, dan saya memindahkan penghantaran pemberitahuan tolak di pelayan ke API HTTP v1 Firebase Cloud Messaging, serta menambah siaran mengikut topik dalam aplikasi dan pemberitahuan bergambar untuk Android.",
+    "lega_title": "Lega",
+    "lega_desc": "Aplikasi Android yang saya bina sendiri untuk pembayar cukai Malaysia: imbas resit dan lihat baki setiap pelepasan cukai untuk tahun itu. Telefon membaca nama kedai, tarikh dan jumlah dengan ML Kit, dan resit serta angka cukai kekal di telefon, tanpa akaun atau pelayan Lega; sandaran pilihan disulitkan dengan frasa laluan anda. Had pelepasan setiap tahun disimpan sebagai data berversi, bukan kod, dan pengiraan pelepasan serta cukai terletak dalam modul Kotlin biasa yang mempunyai ujian unitnya sendiri. Kotlin asli dengan Jetpack Compose, Hilt dan Room, dalam bahasa Inggeris dan Bahasa Melayu. Belum ada di Google Play."
   },
   "resume": {
     "download": "Muat Turun CV",

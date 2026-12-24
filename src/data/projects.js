@@ -1,6 +1,7 @@
 import baglock from "../Assets/Projects/baglock.svg";
 import bookstore from "../Assets/Projects/bookstore.webp";
 import bestinet from "../Assets/Projects/bestinet.svg";
+import lega from "../Assets/Projects/lega.svg";
 import { mytaxScreens, silentSupportScreens, halalSajiScreens, movieGenreScreens } from "./screenshots";
 
 // Single source of truth for the project list. Copy lives in the locale
@@ -13,6 +14,8 @@ import { mytaxScreens, silentSupportScreens, halalSajiScreens, movieGenreScreens
 // imgKind: "phone" renders the image inside a PhoneFrame (portrait shots).
 // imgFit:  "cover" for card art drawn at 16:10, "contain" for mockup PNGs.
 // coursework: "fyp" or "team" labels university work (projects.<kind>Badge).
+// inDevelopment: a personal app not released yet (projects.inDevelopmentBadge,
+// shown in place of the personal badge).
 // liveLink: a hosted demo, offered beside the case study or code link
 // (projects.tryLive).
 export const projects = [
@@ -27,6 +30,17 @@ export const projects = [
     production: true,
     caseStudy: "/mytax",
     tags: ["Flutter", "Dart", "Provider", "Firebase", "HMS"],
+  },
+  {
+    // Private repository and not on Google Play yet, so the card says so and
+    // shows "No public repo". Card art until release screenshots exist.
+    id: "lega",
+    category: "mobile",
+    img: lega,
+    imgFit: "cover",
+    personal: true,
+    inDevelopment: true,
+    tags: ["Kotlin", "Jetpack Compose", "Hilt", "Room", "ML Kit"],
   },
   {
     id: "silentsupport",

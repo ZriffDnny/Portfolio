@@ -251,7 +251,7 @@
     }
   },
   "projects": {
-    "intro": "Production work, company work, three personal apps and the university projects that got me started.",
+    "intro": "Production work, company work, four personal apps and the university projects that got me started.",
     "filterAll": "All",
     "filterWeb": "Web",
     "filterMobile": "Mobile",
@@ -259,6 +259,7 @@
     "emptyTitle": "Nothing here yet",
     "emptyDesc": "No projects in this category yet. Stay tuned!",
     "personalBadge": "Personal project",
+    "inDevelopmentBadge": "In development · not released yet",
     "proprietaryBadge": "Company work · code proprietary",
     "fypBadge": "Final year project",
     "teamBadge": "University team project",
@@ -281,7 +282,9 @@
     "tryLive": "Try it in your browser",
     "productionBadge": "In production",
     "mytax_title": "MyTax",
-    "mytax_desc": "Malaysia's official income tax filing app, used by taxpayers nationwide. I am its sole mobile developer on iOS and Android, and on the separate HMS codebase that ships to Huawei AppGallery. My fixes went out in four iOS releases in ten days in the 2026 filing season, and I moved the server's push sends to FCM HTTP v1 and added topic broadcasts and Android image notifications in the app."
+    "mytax_desc": "Malaysia's official income tax filing app, used by taxpayers nationwide. I am its sole mobile developer on iOS and Android, and on the separate HMS codebase that ships to Huawei AppGallery. My fixes went out in four iOS releases in ten days in the 2026 filing season, and I moved the server's push sends to FCM HTTP v1 and added topic broadcasts and Android image notifications in the app.",
+    "lega_title": "Lega",
+    "lega_desc": "An Android app I am building on my own for Malaysian taxpayers: scan a receipt and see how much room each tax relief has left for the year. The phone reads the shop, date and total with ML Kit, and receipts and tax figures stay on the phone, with no Lega account or server; optional backups are encrypted with your passphrase. Each year's relief limits are versioned data rather than code, and the relief and tax calculations live in a plain Kotlin module with its own unit tests. Native Kotlin with Jetpack Compose, Hilt and Room, in English and Bahasa Melayu. Not on Google Play yet."
   },
   "resume": {
     "download": "Download CV",
