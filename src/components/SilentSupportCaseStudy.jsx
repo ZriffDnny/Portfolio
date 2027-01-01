@@ -7,7 +7,6 @@ import {
   CaseStudyEnd,
   CaseStudyTop,
   CodeFigure,
-  Moment,
   ScreensBand,
   Trace,
 } from "./CaseStudy";
@@ -186,10 +185,6 @@ function SilentSupportCaseStudy() {
                 </dd>
               </div>
             </dl>
-            <p className="text-3 small cs-caption cs-rise">
-              Written from the public repository: the app, two Supabase Edge
-              Functions and four database migrations.
-            </p>
           </header>
         </Container>
       </Section>
@@ -210,13 +205,7 @@ function SilentSupportCaseStudy() {
         </Container>
       </Section>
 
-      {/* 4. Headline moment */}
-      <Moment label="The rule behind every tap">
-        <span>A reply at 0&nbsp;ms.</span>{" "}
-        <span>AI only inside 2.5&nbsp;s.</span>
-      </Moment>
-
-      {/* 5. Body */}
+      {/* 4. Body */}
       <Section hairline>
         <Container narrow>
           <div className="cs-blocks">

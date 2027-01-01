@@ -183,22 +183,6 @@ body {
   font-family: var(--font-body);
   -webkit-font-smoothing: antialiased;
 }
-.aurora {
-  position: absolute;
-  border-radius: 50%;
-  background: radial-gradient(ellipse at center, var(--accent-glow) 0%, rgba(155, 107, 255, 0) 62%);
-  filter: blur(40px);
-}
-.aurora--main { width: 1400px; height: 700px; left: 150px; top: -420px; opacity: 0.6; }
-.aurora--art { width: 760px; height: 560px; right: -160px; top: 60px; opacity: 0.5; }
-.grain {
-  position: absolute;
-  inset: 0;
-  opacity: 0.04;
-  mix-blend-mode: overlay;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.6 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
-  background-size: 220px 220px;
-}
 .text {
   position: absolute;
   left: 72px;
@@ -259,8 +243,8 @@ h1 {
   transform: translateY(-50%);
   border-radius: var(--r-xl);
   border: 1px solid var(--line-strong);
-  background: radial-gradient(ellipse at 50% 110%, var(--accent-soft-2), transparent 70%), var(--bg-3);
-  box-shadow: var(--shadow-glow);
+  background: var(--bg-3);
+  box-shadow: var(--shadow-2);
   overflow: hidden;
 }
 .art > img {
@@ -280,9 +264,9 @@ h1 {
   transform: translateX(-50%);
   padding: 9px;
   border-radius: 42px;
-  background: linear-gradient(160deg, #2a2338 0%, #0d0915 100%);
-  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.09), 0 0 0 5px #06040b,
-    0 30px 80px -30px var(--accent-glow);
+  background: linear-gradient(160deg, #2a302e 0%, #0b0f0d 100%);
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.09), 0 0 0 5px #050807,
+    0 50px 100px -40px rgba(0, 0, 0, 0.85);
 }
 .art--phone .phone img {
   display: block;
@@ -295,8 +279,6 @@ h1 {
 // The LinkedIn post: the same pieces stacked in one column, with the art
 // panel filling whatever the title leaves above the byline.
 const POST_CSS = `
-.aurora--main { width: 1500px; height: 900px; left: -260px; top: -560px; }
-.aurora--art { width: 1100px; height: 900px; right: auto; left: -10px; top: 560px; }
 .sheet {
   position: absolute;
   inset: 88px 72px 80px;
@@ -401,27 +383,21 @@ const bylineMarkup = (address) => `<div class="byline">
   </div>`;
 
 function cardMarkup(card, address) {
-  return `<div class="aurora aurora--main"></div>
-<div class="aurora aurora--art"></div>
-<div class="text">
+  return `<div class="text">
   <div class="wordmark">ZD<span>.</span></div>
   ${headingMarkup(card)}
   ${bylineMarkup(address)}
 </div>
-${artMarkup(card)}
-<div class="grain"></div>`;
+${artMarkup(card)}`;
 }
 
 function postMarkup(card, address) {
-  return `<div class="aurora aurora--main"></div>
-<div class="aurora aurora--art"></div>
-<div class="sheet">
+  return `<div class="sheet">
   <div class="wordmark">ZD<span>.</span></div>
   ${headingMarkup(card)}
   ${artMarkup(card)}
   ${bylineMarkup(address)}
-</div>
-<div class="grain"></div>`;
+</div>`;
 }
 
 function featureMarkup(app, line) {

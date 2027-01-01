@@ -34,8 +34,6 @@
 .pcard__media--phone {
   align-items: flex-start;
   padding: var(--s-6) var(--s-6) 0;
-  background: radial-gradient(ellipse at 50% 110%, var(--accent-soft-2), transparent 70%),
-    var(--bg-3);
 }
 
 .pcard__media--phone .phone {

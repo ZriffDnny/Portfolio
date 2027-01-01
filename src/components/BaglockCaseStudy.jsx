@@ -6,7 +6,6 @@ import {
   CaseStudyEnd,
   CaseStudyTop,
   CodeFigure,
-  Moment,
   Trace,
 } from "./CaseStudy";
 import photo from "../Assets/Projects/baglock.jpg";
@@ -234,12 +233,7 @@ function BaglockCaseStudy() {
         </Container>
       </Section>
 
-      {/* 4. Headline moment */}
-      <Moment label="What a stranger at the lock sets off">
-        Three failed matches, two texts.
-      </Moment>
-
-      {/* 5. Body */}
+      {/* 4. Body */}
       <Section hairline>
         <Container narrow>
           <div className="cs-blocks">

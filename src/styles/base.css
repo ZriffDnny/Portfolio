@@ -1,7 +1,7 @@
 /* ==========================================================================
    Base: reset, typography, focus, scrollbar, and the shared primitives
    every page builds from (.container, .section, .eyebrow, .btn, .chip,
-   .surface, .prose, .phone, .wordmark, .site-backdrop).
+   .surface, .prose, .phone, .wordmark).
    No !important anywhere. Page-specific rules live in styles/<page>.css.
    ========================================================================== */
 
@@ -394,7 +394,7 @@ html {
   box-shadow: 0 14px 30px -14px rgba(0, 0, 0, 0.7);
 }
 
-/* Ink on violet in dark, white on deep violet in light: both clear 4.5:1 */
+/* Ink on mint in dark, white on deep green in light: both clear 4.5:1 */
 .btn--accent {
   background: var(--accent-strong);
   color: var(--text-inverse);
@@ -405,7 +405,7 @@ html {
   color: var(--text-inverse);
   background: var(--accent);
   transform: translateY(-2px);
-  box-shadow: 0 14px 34px -14px var(--accent-glow);
+  box-shadow: 0 14px 30px -14px rgba(0, 0, 0, 0.7);
 }
 
 .btn--ghost {
@@ -606,10 +606,9 @@ html {
   max-width: 300px;
   padding: 10px;
   border-radius: 46px;
-  background: linear-gradient(160deg, #2a2338 0%, #0d0915 100%);
+  background: linear-gradient(160deg, #2a302e 0%, #0b0f0d 100%);
   box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.09),
-    0 0 0 5px #06040b, 0 50px 100px -40px rgba(0, 0, 0, 0.85),
-    0 30px 80px -30px var(--accent-glow);
+    0 0 0 5px #050807, 0 50px 100px -40px rgba(0, 0, 0, 0.85);
 }
 
 .phone__screen {
@@ -633,7 +632,7 @@ html {
   width: 84px;
   height: 24px;
   border-radius: var(--r-full);
-  background: #06040b;
+  background: #050807;
   z-index: 1;
 }
 
@@ -654,9 +653,8 @@ html {
 }
 
 html[data-theme="light"] .phone {
-  box-shadow: 0 0 0 1px rgba(22, 13, 40, 0.12),
-    0 0 0 5px #1a1226, 0 50px 100px -40px rgba(22, 13, 40, 0.45),
-    0 30px 80px -30px var(--accent-glow);
+  box-shadow: 0 0 0 1px rgba(12, 30, 24, 0.12),
+    0 0 0 5px #141c19, 0 50px 100px -40px rgba(12, 30, 24, 0.45);
 }
 
 /* ---- Wordmark ---------------------------------------------------------- */
@@ -680,59 +678,6 @@ html[data-theme="light"] .phone {
 .wordmark__dot {
   color: var(--accent);
   margin-left: 1px;
-}
-
-/* ---- Site backdrop: aurora + grain (replaces particles) --------------- */
-.site-backdrop {
-  position: fixed;
-  inset: 0;
-  z-index: var(--z-backdrop);
-  pointer-events: none;
-  overflow: hidden;
-}
-
-.site-backdrop__aurora {
-  position: absolute;
-  top: -32vh;
-  left: 50%;
-  width: 130vw;
-  max-width: 1700px;
-  aspect-ratio: 2 / 1;
-  transform: translateX(-50%);
-  background: radial-gradient(
-    ellipse at center,
-    var(--accent-glow) 0%,
-    rgba(155, 107, 255, 0) 62%
-  );
-  opacity: 0.6;
-  filter: blur(40px);
-}
-
-.site-backdrop__aurora--secondary {
-  top: auto;
-  bottom: -40vh;
-  left: 80%;
-  width: 70vw;
-  opacity: 0.25;
-}
-
-.site-backdrop__grain {
-  position: absolute;
-  inset: 0;
-  opacity: 0.04;
-  mix-blend-mode: overlay;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.6 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
-  background-size: 220px 220px;
-}
-
-html[data-theme="light"] .site-backdrop__aurora {
-  opacity: 0.3;
-  filter: blur(60px);
-}
-
-html[data-theme="light"] .site-backdrop__grain {
-  opacity: 0.1;
-  mix-blend-mode: multiply;
 }
 
 /* ---- Utilities --------------------------------------------------------- */
@@ -829,7 +774,7 @@ html[data-theme="light"] .site-backdrop__grain {
 /* ---- Print --------------------------------------------------------------
    Always the light palette, whatever the theme on screen: dark ink on white
    paper, and nothing that only makes sense on a screen (the fixed chrome,
-   the backdrop, the footer). utils/printReveal.js shows the blocks still
+   the footer). utils/printReveal.js shows the blocks still
    waiting to reveal on scroll. The light selector is listed as well because
    tokens.css declares the light palette on html[data-theme="light"], which
    outranks :root whatever the order. */
@@ -839,21 +784,20 @@ html[data-theme="light"] .site-backdrop__grain {
     --bg-0: #ffffff;
     --bg-1: #ffffff;
     --bg-2: #ffffff;
-    --bg-3: #efe9f7;
+    --bg-3: #e0ece6;
     --bg-elev: #ffffff;
-    --line: rgba(22, 13, 40, 0.16);
-    --line-strong: rgba(22, 13, 40, 0.24);
-    --text-1: #160e24;
-    --text-2: rgba(22, 14, 36, 0.78);
-    --text-3: rgba(22, 14, 36, 0.66);
+    --line: rgba(12, 30, 24, 0.16);
+    --line-strong: rgba(12, 30, 24, 0.24);
+    --text-1: #0f1a16;
+    --text-2: rgba(15, 26, 22, 0.78);
+    --text-3: rgba(15, 26, 22, 0.66);
     --text-inverse: #ffffff;
-    --accent: #6b2fd9;
-    --accent-strong: #5a22c4;
-    --accent-deep: #4a17a8;
-    --accent-text: #5a22c4;
-    --accent-soft: rgba(107, 47, 217, 0.08);
-    --accent-soft-2: rgba(107, 47, 217, 0.14);
-    --accent-glow: rgba(107, 47, 217, 0);
+    --accent: #0f6b55;
+    --accent-strong: #0f5b4b;
+    --accent-deep: #0a4236;
+    --accent-text: #0f5b4b;
+    --accent-soft: rgba(15, 91, 75, 0.08);
+    --accent-soft-2: rgba(15, 91, 75, 0.14);
     --ok: #16a34a;
     --ok-text: #166534;
     --ok-soft: rgba(22, 163, 74, 0.1);
@@ -864,7 +808,6 @@ html[data-theme="light"] .site-backdrop__grain {
        declaration, ring included. */
     --shadow-1: 0 0 0 0 transparent;
     --shadow-2: 0 0 0 0 transparent;
-    --shadow-glow: 0 0 0 1px var(--line-strong);
     --nav-h: 0px;
     color-scheme: light;
   }
@@ -887,13 +830,11 @@ html[data-theme="light"] .site-backdrop__grain {
   html .menu,
   html .skip-link,
   html .preloader,
-  html .site-backdrop,
   html .social-sidebar,
   html .back-to-top,
   html .scroll-progress,
   html .toast-stack,
   html .konami-overlay,
-  html .custom-cursor,
   html .footer,
   html .cs-top,
   html .cs-end .cs-back,
@@ -935,7 +876,6 @@ html[data-theme="light"] .site-backdrop__grain {
   .cs-facts,
   .cs-stat,
   .cs-press,
-  .cs-moment,
   .cs-trace__step,
   .cs-compare__row {
     break-inside: avoid;

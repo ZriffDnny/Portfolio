@@ -7,7 +7,6 @@ import {
   CaseStudyEnd,
   CaseStudyTop,
   CodeFigure,
-  Moment,
   ScreensBand,
   Trace,
 } from "./CaseStudy";
@@ -181,11 +180,6 @@ function MovieGenreCaseStudy() {
                 Try it in your browser
               </Button>
             </div>
-            <p className="text-3 small cs-caption cs-rise">
-              Written from the public repository: the training code and its
-              saved results, the Flutter app, both test suites and the study
-              guide.
-            </p>
           </header>
         </Container>
       </Section>
@@ -206,12 +200,7 @@ function MovieGenreCaseStudy() {
         </Container>
       </Section>
 
-      {/* 4. Headline moment */}
-      <Moment label="Held to the same answers by tests on both sides">
-        <span>Trained in Python.</span> <span>Run in Dart.</span>
-      </Moment>
-
-      {/* 5. Body */}
+      {/* 4. Body */}
       <Section hairline>
         <Container narrow>
           <div className="cs-blocks">
