@@ -74,7 +74,7 @@ Do not add what a release contained (a feature, a fix) unless Zariff confirms th
 
 ## 4. Elsewhere
 
-- Run `git grep -n -E "1\.0\.[0-9]+|App Store releases"` and confirm nothing outside the facts row repeats a version or the release count. Leave `package-lock.json` out of it. If the public resume repeats one, use `/resume` for that edit.
+- Run `git grep -n -E "1\.0\.[0-9]+|App Store releases"` and confirm nothing outside the facts row repeats a version or the release count. The one exception is the Home stat (`src/data/stats.js`, and `stats.appStoreReleases` in both locale files): it counts 2026 only, so leave it at 18. Leave `package-lock.json` out of it. If the public resume repeats one, use `/resume` for that edit.
 - `public/sitemap.xml`: `lastmod` for `/mytax` to today.
 - If a listing's install figure moved, tell Zariff and offer `/install-counts`; do not edit counts here.
 

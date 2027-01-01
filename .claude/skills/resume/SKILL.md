@@ -39,7 +39,7 @@ The resume repeats facts the site also shows. If the edit changed one of these, 
 | Selected projects | `src/data/projects.js` and `projects.<id>_*` in both locales |
 | Skills | `src/components/About/Stack.jsx` |
 | Education | `education.*` in both locales |
-| Certifications | the array in `src/components/About/Certifications.jsx` (and the 100+ stat in `src/data/stats.js` only if the LinkedIn list backs it) |
+| Certifications | the array in `src/components/About/Certifications.jsx` |
 | MyTax facts | `src/components/MyTaxCaseStudy.jsx`, `featuredDescription` and `mytax_desc` in both locales |
 
 Site copy changes need both `en.json` and `ms.json`.
