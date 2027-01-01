@@ -1,6 +1,6 @@
 /* ==========================================================================
    Chrome: navbar, mobile menu, footer, social rail, scroll progress,
-   back-to-top, toasts, konami card, preloader.
+   back-to-top, toasts, konami card, cursor, preloader.
    ========================================================================== */
 
 /* ---- Navbar ------------------------------------------------------------ */
@@ -554,7 +554,7 @@ body.menu-open {
   border-radius: var(--r-xl);
   background: var(--bg-elev);
   border: 1px solid var(--line-strong);
-  box-shadow: var(--shadow-2);
+  box-shadow: var(--shadow-glow);
   text-align: center;
   max-width: 90vw;
   animation: konami-pop 0.5s var(--ease-spring);
@@ -604,6 +604,56 @@ body.menu-open {
   100% {
     opacity: 0;
   }
+}
+
+/* ---- Cursor ------------------------------------------------------------ */
+.custom-cursor {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: var(--z-cursor);
+  opacity: 0;
+  background: radial-gradient(
+    circle,
+    rgba(183, 140, 255, 0.75) 0%,
+    rgba(183, 140, 255, 0.15) 60%,
+    rgba(183, 140, 255, 0) 100%
+  );
+  mix-blend-mode: screen;
+  transition: opacity 0.25s ease, background 0.2s ease;
+  will-change: transform;
+}
+
+.custom-cursor.cursor-hover {
+  background: radial-gradient(
+    circle,
+    rgba(183, 140, 255, 0.95) 0%,
+    rgba(183, 140, 255, 0.35) 50%,
+    rgba(183, 140, 255, 0) 100%
+  );
+}
+
+html[data-theme="light"] .custom-cursor {
+  background: radial-gradient(
+    circle,
+    rgba(107, 47, 217, 0.55) 0%,
+    rgba(107, 47, 217, 0.15) 60%,
+    rgba(107, 47, 217, 0) 100%
+  );
+  mix-blend-mode: multiply;
+}
+
+html[data-theme="light"] .custom-cursor.cursor-hover {
+  background: radial-gradient(
+    circle,
+    rgba(107, 47, 217, 0.8) 0%,
+    rgba(107, 47, 217, 0.3) 50%,
+    rgba(107, 47, 217, 0) 100%
+  );
 }
 
 /* ---- Preloader --------------------------------------------------------- */

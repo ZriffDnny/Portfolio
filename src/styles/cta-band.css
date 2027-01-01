@@ -4,11 +4,31 @@
    ========================================================================== */
 
 .surface.cta-band {
+  position: relative;
+  overflow: hidden;
   max-width: 760px;
   margin-inline: auto;
   padding: clamp(2.5rem, 6vw, 4rem);
   text-align: center;
-  box-shadow: var(--shadow-2);
+  box-shadow: var(--shadow-glow);
+}
+
+.cta-band::before {
+  content: "";
+  position: absolute;
+  top: -35%;
+  right: -20%;
+  width: 55%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: radial-gradient(circle, var(--accent-glow), transparent 65%);
+  filter: blur(30px);
+  opacity: 0.6;
+  pointer-events: none;
+}
+
+.cta-band > * {
+  position: relative;
 }
 
 .cta-band h2 {

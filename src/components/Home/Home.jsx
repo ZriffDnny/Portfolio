@@ -130,6 +130,7 @@ function Home() {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.9, delay: 0.15, ease: EASE }}
             >
+              <div className="home-hero__glow" aria-hidden="true" />
               <div className="home-hero__stack">
                 <div className="home-hero__side home-hero__side--left" aria-hidden="true">
                   <PhoneFrame src={screenshots[0]} alt="" size="sm" />

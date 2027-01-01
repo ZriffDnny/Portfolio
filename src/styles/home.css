@@ -72,7 +72,7 @@
 /* ---- Hero ---------------------------------------------------------------- */
 .section.home-hero {
   padding-top: calc(var(--section-y) * 0.5);
-  /* Clips the side phones so nothing widens the page. */
+  /* Clips the side phones and the glow so nothing widens the page. */
   overflow: hidden;
 }
 
@@ -195,6 +195,15 @@ html[lang|="ms"] .home-hero__title {
 .home-hero__visual {
   position: relative;
   min-width: 0;
+}
+
+.home-hero__glow {
+  position: absolute;
+  inset: -20%;
+  background: radial-gradient(circle at 50% 40%, var(--accent-glow), transparent 60%);
+  filter: blur(50px);
+  opacity: 0.7;
+  pointer-events: none;
 }
 
 .home-hero__stack {
