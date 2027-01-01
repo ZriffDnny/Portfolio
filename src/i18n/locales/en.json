@@ -110,7 +110,7 @@
     "appStoreReleases": "MyTax App Store releases in 2026",
     "releasesInTenDays": "iOS releases in ten days",
     "defectsFixed": "Defects fixed in one release",
-    "warningsCleared": "Warnings cleared per codebase"
+    "soleDeveloper": "Sole mobile developer on MyTax"
   },
   "about": {
     "viewCredential": "View credential",
