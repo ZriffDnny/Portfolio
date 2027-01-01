@@ -79,7 +79,7 @@ const facts = [
     "1.0.54 (App Store) · 1.0.57 (Google Play) · 1.0.56 (AppGallery)",
   ],
   ["Latest release", "December 2026"],
-  ["Release record", "15 App Store releases, February to December 2026"],
+  ["Release record", "18 App Store releases, February to December 2026"],
 ];
 
 // One notification from the server to the phone, before and after the move

@@ -18,8 +18,7 @@ const CREDLY_PROFILE =
   "https://www.credly.com/users/zariff-danial-bin-zul-azhar";
 
 // The full list (127 as of November 2026) lives on LinkedIn; the rows below
-// are the ones that matter most for a mobile role, newest first. It backs the
-// 100+ stat.
+// are the ones that matter most for a mobile role, newest first.
 const LINKEDIN_CERTIFICATIONS =
   "https://www.linkedin.com/in/zariffdanial/details/certifications/";
 
