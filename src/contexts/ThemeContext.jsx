@@ -4,7 +4,7 @@ import { readStorage, writeStorage } from "../utils/storage";
 const ThemeContext = createContext({ theme: "dark", toggleTheme: () => {} });
 
 // Must match --bg-0 in src/styles/tokens.css for each theme.
-const THEME_COLOR = { dark: "#09060f", light: "#faf8fd" };
+const THEME_COLOR = { dark: "#070b0a", light: "#f8faf9" };
 
 // A browser that blocks site data throws on localStorage itself; that must
 // fall back to the OS preference, never blank the site. readStorage and

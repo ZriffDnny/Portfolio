@@ -5,6 +5,5 @@ export { default as Block } from "./Block";
 export { default as CaseStudyTop } from "./CaseStudyTop";
 export { default as CaseStudyEnd } from "./CaseStudyEnd";
 export { default as CodeFigure } from "./CodeFigure";
-export { default as Moment } from "./Moment";
 export { default as ScreensBand } from "./ScreensBand";
 export { default as Trace } from "./Trace";

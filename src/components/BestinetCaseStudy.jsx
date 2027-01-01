@@ -1,6 +1,6 @@
 import { useTranslation } from "react-i18next";
 import { Container, Section, Reveal } from "./ui";
-import { Block, CaseStudyEnd, CaseStudyTop, Moment, Trace } from "./CaseStudy";
+import { Block, CaseStudyEnd, CaseStudyTop, Trace } from "./CaseStudy";
 import cardArt from "../Assets/Projects/bestinet.svg";
 import usePageMeta from "../hooks/usePageMeta";
 import "../styles/casestudy.css";
@@ -136,10 +136,7 @@ function BestinetCaseStudy() {
         </Container>
       </Section>
 
-      {/* 4. Headline moment */}
-      <Moment label="What the trace found">Two defects, one silent failure.</Moment>
-
-      {/* 5. Body */}
+      {/* 4. Body */}
       <Section hairline>
         <Container narrow>
           <div className="cs-blocks">

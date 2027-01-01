@@ -1,7 +1,7 @@
 /* ==========================================================================
    Case studies (/mytax, /bestinet, /silent-support and /baglock)
    Builds only on tokens.css and base.css primitives; no overrides by force.
-   .cs-art, .cs-moment and .cs-trace are the Bestinet additions, which
+   .cs-art and .cs-trace are the Bestinet additions, which
    /baglock reuses; its own additions are at the end of the file.
    ========================================================================== */
 
@@ -458,30 +458,6 @@
   text-align: center;
 }
 
-/* ---- Headline moment: a display line where MyTax shows a number ---------- */
-.cs-moment {
-  display: grid;
-  justify-items: center;
-  gap: var(--s-4);
-  text-align: center;
-}
-
-.cs-moment__line {
-  font-family: var(--font-display);
-  font-size: var(--fs-display);
-  font-weight: 800;
-  letter-spacing: var(--track-display);
-  line-height: var(--lh-tight);
-  color: var(--text-1);
-  max-width: 14ch;
-  text-wrap: balance;
-}
-
-.cs-moment__label {
-  text-align: center;
-  line-height: 1.5;
-}
-
 /* ---- Trace stepper: CSS only, one row per step, rail between the nodes --- */
 .cs-trace {
   display: grid;
@@ -582,11 +558,6 @@
     border-color: color-mix(in srgb, var(--danger) 35%, transparent);
     background: color-mix(in srgb, var(--danger) 12%, transparent);
   }
-}
-
-/* Silent Support's two-sentence moment line: one sentence per line. */
-.cs-moment__line > span {
-  display: block;
 }
 
 /* A step that describes something that was broken and has been fixed:

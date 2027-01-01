@@ -236,7 +236,7 @@ function CodebaseDiagram() {
         </text>
       </svg>
       <figcaption className="mono cs-art__caption">
-        Two codebases, one backend
+        How the two codebases connect
       </figcaption>
     </figure>
   );
@@ -465,7 +465,7 @@ function MyTaxCaseStudy() {
               </div>
             </Block>
 
-            <Block index="06" title="Two codebases, one product">
+            <Block index="06" title="Why there are two codebases">
               <div className="prose">
                 <p>
                   The Huawei build runs without Google Mobile Services, so
