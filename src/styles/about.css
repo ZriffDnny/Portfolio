@@ -124,8 +124,24 @@
 
 /* ---- Featured work ----------------------------------------------------- */
 .fw-panel {
+  position: relative;
   overflow: hidden;
+  isolation: isolate;
   padding: clamp(1.75rem, 4vw, 3rem);
+}
+
+.fw-panel::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  top: -180px;
+  right: -180px;
+  width: 560px;
+  height: 560px;
+  border-radius: 50%;
+  background: radial-gradient(circle, var(--accent-glow) 0%, transparent 65%);
+  opacity: 0.55;
+  pointer-events: none;
 }
 
 .fw-grid {

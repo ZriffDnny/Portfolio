@@ -6,30 +6,30 @@
 
 :root {
   /* Surfaces, deepest to most elevated */
-  --bg-0: #070b0a;
-  --bg-1: #0c1210;
-  --bg-2: #121a17;
-  --bg-3: #1a2521;
-  --bg-elev: #202c27;
+  --bg-0: #09060f;
+  --bg-1: #0e0a17;
+  --bg-2: #15101f;
+  --bg-3: #1d1729;
+  --bg-elev: #231c31;
 
   /* Hairlines */
   --line: rgba(255, 255, 255, 0.08);
   --line-strong: rgba(255, 255, 255, 0.15);
 
   /* Text */
-  --text-1: #eff6f3;
-  --text-2: rgba(239, 246, 243, 0.7);
-  --text-3: rgba(239, 246, 243, 0.52);
-  --text-inverse: #06100c;
+  --text-1: #f4f0fb;
+  --text-2: rgba(244, 240, 251, 0.7);
+  --text-3: rgba(244, 240, 251, 0.52);
+  --text-inverse: #0b0714;
 
-  /* Accent: one mint, taken from the panels in the MyTax screenshots and
-     used sparingly */
-  --accent: #a3dcc0;
-  --accent-strong: #86cdaa;
-  --accent-deep: #3f8f70;
-  --accent-text: #a9dfc4;
-  --accent-soft: rgba(163, 220, 192, 0.1);
-  --accent-soft-2: rgba(163, 220, 192, 0.18);
+  /* Accent: one violet, used sparingly */
+  --accent: #b78cff;
+  --accent-strong: #9b6bff;
+  --accent-deep: #6d3fd6;
+  --accent-text: #cdb0ff;
+  --accent-soft: rgba(183, 140, 255, 0.12);
+  --accent-soft-2: rgba(183, 140, 255, 0.2);
+  --accent-glow: rgba(155, 107, 255, 0.35);
 
   /* Status */
   --ok: #4ade80;
@@ -88,11 +88,13 @@
   --r-xl: 28px;
   --r-full: 999px;
 
-  /* Elevation */
+  /* Elevation. Glow is reserved for hero-level objects. */
   --shadow-1: inset 0 1px 0 rgba(255, 255, 255, 0.04),
     0 8px 24px -12px rgba(0, 0, 0, 0.6);
   --shadow-2: inset 0 1px 0 rgba(255, 255, 255, 0.05),
     0 24px 60px -24px rgba(0, 0, 0, 0.7);
+  --shadow-glow: 0 0 0 1px var(--line-strong),
+    0 30px 80px -30px var(--accent-glow);
 
   /* Motion */
   --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
@@ -103,36 +105,39 @@
 
   /* Chrome */
   --nav-h: 72px;
-  --nav-bg: rgba(7, 11, 10, 0.72);
+  --nav-bg: rgba(9, 6, 15, 0.72);
+  --z-backdrop: 0;
   --z-page: 1;
   --z-nav: 100;
   --z-overlay: 200;
   --z-toast: 300;
+  --z-cursor: 999;
 
   color-scheme: dark;
 }
 
 html[data-theme="light"] {
-  --bg-0: #f8faf9;
-  --bg-1: #eff5f2;
+  --bg-0: #faf8fd;
+  --bg-1: #f4f0fa;
   --bg-2: #ffffff;
-  --bg-3: #e0ece6;
+  --bg-3: #efe9f7;
   --bg-elev: #ffffff;
 
-  --line: rgba(12, 30, 24, 0.09);
-  --line-strong: rgba(12, 30, 24, 0.16);
+  --line: rgba(22, 13, 40, 0.09);
+  --line-strong: rgba(22, 13, 40, 0.16);
 
-  --text-1: #0f1a16;
-  --text-2: rgba(15, 26, 22, 0.7);
-  --text-3: rgba(15, 26, 22, 0.62);
+  --text-1: #160e24;
+  --text-2: rgba(22, 14, 36, 0.7);
+  --text-3: rgba(22, 14, 36, 0.62);
   --text-inverse: #ffffff;
 
-  --accent: #0f6b55;
-  --accent-strong: #0f5b4b;
-  --accent-deep: #0a4236;
-  --accent-text: #0f5b4b;
-  --accent-soft: rgba(15, 91, 75, 0.08);
-  --accent-soft-2: rgba(15, 91, 75, 0.14);
+  --accent: #6b2fd9;
+  --accent-strong: #5a22c4;
+  --accent-deep: #4a17a8;
+  --accent-text: #5a22c4;
+  --accent-soft: rgba(107, 47, 217, 0.08);
+  --accent-soft-2: rgba(107, 47, 217, 0.14);
+  --accent-glow: rgba(107, 47, 217, 0.22);
 
   --ok: #16a34a;
   --ok-text: #166534;
@@ -142,12 +147,14 @@ html[data-theme="light"] {
      fill, and red-600 only reaches 3.8:1 there (WCAG AA needs 4.5:1). */
   --danger: #b91c1c;
 
-  --shadow-1: 0 1px 2px rgba(12, 30, 24, 0.06),
-    0 8px 24px -12px rgba(12, 30, 24, 0.18);
-  --shadow-2: 0 2px 4px rgba(12, 30, 24, 0.06),
-    0 24px 60px -24px rgba(12, 30, 24, 0.25);
+  --shadow-1: 0 1px 2px rgba(22, 13, 40, 0.06),
+    0 8px 24px -12px rgba(22, 13, 40, 0.18);
+  --shadow-2: 0 2px 4px rgba(22, 13, 40, 0.06),
+    0 24px 60px -24px rgba(22, 13, 40, 0.25);
+  --shadow-glow: 0 0 0 1px var(--line-strong),
+    0 30px 80px -30px var(--accent-glow);
 
-  --nav-bg: rgba(248, 250, 249, 0.78);
+  --nav-bg: rgba(250, 248, 253, 0.78);
 
   color-scheme: light;
 }

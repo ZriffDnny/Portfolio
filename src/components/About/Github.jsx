@@ -10,17 +10,17 @@ import "../../styles/about-sections.css";
 const palette = {
   dark: [
     "rgba(255,255,255,0.06)",
-    "#1f3d32",
-    "#33705a",
-    "#62ab8b",
-    "#a3dcc0",
+    "#3b2a5e",
+    "#5f3fa3",
+    "#8d63e0",
+    "#b78cff",
   ],
   light: [
-    "rgba(15,91,75,0.08)",
-    "#bfe0d2",
-    "#7dbda3",
-    "#35876c",
-    "#0a4236",
+    "rgba(107,47,217,0.08)",
+    "#d9c8f5",
+    "#a98ae6",
+    "#7a4fd1",
+    "#4a17a8",
   ],
 };
 

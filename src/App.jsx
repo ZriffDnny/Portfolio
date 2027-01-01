@@ -14,11 +14,13 @@ import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
 import ScrollToTop, { usePageEntry, focusQuietly } from "./components/ScrollToTop";
 import { RouteErrorBoundary } from "./components/ErrorBoundary";
+import CustomCursor from "./components/CustomCursor";
 import ScrollProgress from "./components/ScrollProgress";
 import BackToTop from "./components/BackToTop";
 import SocialSidebar from "./components/SocialSidebar";
 import KonamiEgg from "./components/KonamiEgg";
 import ToastContainer from "./components/ToastContainer";
+import Backdrop from "./components/ui/Backdrop";
 import { ThemeProvider } from "./contexts/ThemeContext";
 import { ToastProvider, useToast } from "./contexts/ToastContext";
 import lazyPreload from "./utils/lazyPreload";
@@ -255,10 +257,12 @@ function App({ analyticsChange = null }) {
             <Router>
               <HtmlLang />
               {preloader && <Preloader onDone={hidePreloader} />}
+              <Backdrop />
               <a href="#main" className="skip-link" inert={menuOpen} onClick={skipToMain}>
                 {t("skipToContent", "Skip to content")}
               </a>
               <div className="App">
+                <CustomCursor />
                 <ScrollProgress />
                 <Navbar onMenuChange={setMenuOpen} resumeIntent={resumeIntent} />
                 <ScrollToTop />
