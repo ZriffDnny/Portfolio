@@ -107,10 +107,10 @@
     "title": "Get in touch"
   },
   "stats": {
-    "certifications": "Certifications",
-    "technologies": "Technologies",
-    "appsShipped": "App in production",
-    "yearsCoding": "Years coding"
+    "appStoreReleases": "MyTax App Store releases in 2026",
+    "releasesInTenDays": "iOS releases in ten days",
+    "defectsFixed": "Defects fixed in one release",
+    "warningsCleared": "Warnings cleared per codebase"
   },
   "about": {
     "viewCredential": "View credential",
